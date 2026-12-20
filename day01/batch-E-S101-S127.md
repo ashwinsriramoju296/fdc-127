@@ -126,7 +126,7 @@ Video pieces: label "YouTube script + Instagram"; YouTube upload is BLOCKED-TOOL
 - **Output — poster visual spec:** Format: A2 pop-up launch poster + 4:5 Instagram crop. Layout: dark vertical poster; top half a deep-sea submersible light beam cutting down through black water; bottom half the pop-up room sketch with one lit doorway labelled "Dive room"; small film clapperboard mark bottom left. Colour: near-black blue #0A1A2A, beam white, single orange safety accent. Headline: "It opens at dusk. By midnight it is under water." Copy: "A ten-minute room from a deep-sea film. Step in. Lights go down." Type: condensed sans, large headline, one line body. Print on matte stock so it reads like film paperwork.
 - **Channel draft:** Instagram + LinkedIn — poster mockup plus a 3-slide room plan; LinkedIn post on the production-house partnership.
 - **Skill used:** Art Director (Pop-up Visual)
-- **Thinking skills:** Visual, Narrative, Lateral, Pre-Mortem, Scarcity framing
+- **Thinking skills:** Visual, Narrative, Lateral, Pre-Mortem, Economic
 - **Key insight:** A pop-up with an ending is easier to sell than one with a product.
 - **Decision made:** Make the room a 10-minute timed experience tied to dusk.
 - **Risk killed:** A pop-up that stays open too long and loses its reason to visit.
@@ -359,7 +359,7 @@ Video pieces: label "YouTube script + Instagram"; YouTube upload is BLOCKED-TOOL
 ---
 
 ## S123 — Senior Visual Ads
-- **Title / hook:** "You Cannot See the Air That Holds You Up" — a EU key visual for aerodynamic design software, shot as a wind-tunnel wing.
+- **Title / hook:** "You Cannot See the Air That Holds You Up" — an EU key visual for aerodynamic design software, shot as a wind-tunnel wing.
 - **Media type:** image (poster visual spec)
 - **Primary:** 26 Aerodynamics / CFD | **Fusion 2:** 25 Aircraft Design / CAD | **Fusion 3:** 27 Aerospace
 - **Fusion logic:** The same engineering team runs the CAD model through CFD and validates against flight test; one buyer, one airframe model.
@@ -407,7 +407,7 @@ Video pieces: label "YouTube script + Instagram"; YouTube upload is BLOCKED-TOOL
 ---
 
 ## S126 — Experiential Designer
-- **Title / hook:** "The Open Day Where the Grid Is a Model You Can Touch" — a EU nuclear site visitor centre with a storage handoff demo.
+- **Title / hook:** "The Open Day Where the Grid Is a Model You Can Touch" — an EU nuclear site visitor centre with a storage handoff demo.
 - **Media type:** image (visual spec)
 - **Primary:** 8 Nuclear | **Fusion 2:** 9 Energy Storage / Transmission | **Fusion 3:** 7 Renewable Energy
 - **Fusion logic:** Nuclear baseload, storage and renewables all balance on the same grid; the visitor centre tells that one story to one community.
