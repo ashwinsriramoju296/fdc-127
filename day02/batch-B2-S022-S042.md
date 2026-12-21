@@ -1,0 +1,1 @@
+$(cat /mnt/archil/buffy/work/fdc/day02/batch-B2-S022-S042.md)
