@@ -471,7 +471,7 @@ Rules: locked 59-industry list, primary rotation Aircraft Design / CAD (25) to A
 
 **Pushed file link:** https://github.com/ashwinsriramoju296/fdc-127/blob/main/day07/batch-C2-S107-S127.md
 
-**Byte size:** 39214
+**Byte size:** 39200
 
 | S id | Service | Primary industry | Country | PASS or FAIL |
 | S107 | Exhibition | 25 Aircraft Design / CAD | Kuwait | PASS |
