@@ -339,7 +339,7 @@ Rules: locked 59-industry list, primary rotation Mining (5) to Production Houses
 
 **Pushed file:** https://github.com/ashwinsriramoju296/fdc-127/blob/main/day07/batch-A4-S028-S042.md
 
-**Byte size:** see verification after push.
+**Byte size:** 26620 bytes.
 
 | S id | Service | Primary industry | Country | Result |
 |---|---|---|---|---|
