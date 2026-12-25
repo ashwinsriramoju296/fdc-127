@@ -1,0 +1,1 @@
+$(cat fdc/day07/batch-A3-S019-S027.md)
