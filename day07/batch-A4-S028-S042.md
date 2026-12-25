@@ -293,6 +293,8 @@ Rules: locked 59-industry list, primary rotation Mining (5) to Production Houses
 
 ## S041 | Motion Graphics That Turn Race Data into a Lap
 
+**Hook:** An F1 team posts a timing table after a race, and fans cannot feel the lap.
+
 **Output (Motion Graphics | Motion Graphics):** 20-second motion graphic, 16:9, 1920x1080, 60 fps. Subject: one lap as animated data. Shot list with timing: 0-3s track outline draws in; 3-8s car dot travels sector 1; 8-13s sector 2 with speed trace; 13-17s sector 3 with delta; 17-20s final time and 4-word card. Palette: track #6B7280, car #B45309, sectors #0C4A6E, #16A34A, #7C3AED, ground #0B1F33, text #F8FAFC. Typography: monospace for numbers, 14 pt. Text on image: sector labels 1 word, final time, 4-word card. No real driver, no real team, no real lap time. Aspect ratio 16:9 plus 9:16 crop. In 2 seconds the viewer must understand a lap as motion.
 
 **Industries:** Primary: 18 Race Tracks / F1 | Fusion 2: 40 5G / Open RAN (shared buyer: the trackside network team that uses the same motion graphics) | Fusion 3: 45 Agentic AI / Multi-Agent (shared buyer: the AI team that generates the same race data visuals) | Country: Germany
