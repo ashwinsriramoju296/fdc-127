@@ -149,34 +149,4 @@ Rules: locked 59-industry list, countries rotate Kuwait, Bahrain, Monaco, EU wit
 
 **Skill used:** Interactive Character. **Thinking skills (5):** leverage points, iterative refinement, pre-mortem, decision matrix, expected value.
 
-**Key Insight:** A buyer reads the interactive character, not the deck. **Decision Made:** Show one interactive character, one message, no extras. **Risk Killed:** A spec that reads as a template.
-
-**MCPs used:** GitHub, Figma, Canva, Notion.
-
-**Money line:** KWD 410 / BHD 490 / EUR 1280 per spec.
-
-**Channel:** GitHub file: day08/batch-B1-S043-S050.md (entry S049); Notion spec: Interactive Character interaction for Energy Storage / Transmission, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS.
-
----
-
-## S050 | An Agent That Turns a Mission Brief into a Task List a Team Trusts
-
-**Hook:** An aerospace programme office writes a 30-page brief, and every subsystem reads a different version.
-
-**Output (Agent | Agent):** One Agent interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Agent interaction for the Marine / Cruise industry in Bahrain, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
-
-**Industries:** Primary: 10 Marine / Cruise | Fusion 2: 21 Textile (shared buyer: the same operator that runs the same programme in the Textile industry) | Fusion 3: 33 Defence Electronics (shared buyer: the same operator that reads the same dashboard in the Defence Electronics industry) | Country: Bahrain
-
-**Buyer role and country:** Marine / Cruise lead, Bahrain.
-
-**Skill used:** Agent. **Thinking skills (5):** decision matrix, expected value, game theory, information asymmetry, marginal thinking.
-
-**Key Insight:** A buyer reads the agent, not the deck. **Decision Made:** Show one agent, one message, no extras. **Risk Killed:** A spec that reads as a template.
-
-**MCPs used:** GitHub, Figma, Canva, Notion.
-
-**Money line:** KWD 410 / BHD 490 / EUR 1280 per spec.
-
-**Channel:** GitHub file: day08/batch-B1-S043-S050.md (entry S050); Notion spec: Agent interaction for Marine / Cruise, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS.
-
----
+**Key Insight:** A buyer reads 
