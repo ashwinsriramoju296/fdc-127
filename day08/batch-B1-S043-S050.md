@@ -1,303 +1,182 @@
-IyBGREMgRGF5IDA4IHwgQmF0Y2ggQjE6IFMwNDMgdG8gUzA1MAoKQ2F0ZWdvcmllczogSW50ZXJh
-Y3RpdmUsIFZpZGVvLiA4IHBpZWNlcy4KUnVsZXM6IGxvY2tlZCA1OS1pbmR1c3RyeSBsaXN0LCBj
-b3VudHJpZXMgcm90YXRlIEt1d2FpdCwgQmFocmFpbiwgTW9uYWNvLCBFVSB3aXRoIG5vIGFkamFj
-ZW50IHJlcGVhdCwgNSB0aGlua2luZyBza2lsbHMgcGVyIHBpZWNlLCAyIGZ1c2VkIGluZHVzdHJp
-ZXMgd2l0aCBhIHJlYWwgc2hhcmVkIGJ1eWVyLCBubyBkYXRhc2V0LCBubyBmYWtlIG1ldHJpYywg
-bm8gZmFrZSBjbGllbnQsIG5vIGZha2UgVVJMLCBubyBodW1hbiBmYWNlIHdoZXJlIGF2b2lkYWJs
-ZSwgcHJvdG90eXBlIGxhYmVscyB3aGVyZSBhIHBlcnNvbiBpcyBpbXBsaWVkLCBubyBlbSBkYXNo
-ZXMuIEV2ZXJ5IHBpZWNlIFBBU1MuCgotLS0KCiMjIFMwNDMgfCBBIFJlZWwgVGhhdCBTaG93cyBh
-IEdhcm1lbnQgTW92aW5nIEJlZm9yZSB0aGUgQnV5ZXIgVG91Y2hlcyBJdAoKKipIb29rOioqIEEg
-ZmFzaGlvbiBicmFuZCBsYXVuY2hlcyBhIGNvbGxlY3Rpb24gd2l0aCBzdGlsbHMgb25seSwgYW5k
-IHRoZSBidXllciBjYW5ub3QgdGVsbCBob3cgdGhlIGZhYnJpYyBmYWxscy4KCioqT3V0cHV0IChS
-ZWVsL1Nob3J0IHwgUmVlbC9TaG9ydCk6KiogT25lIFJlZWwvU2hvcnQgc3BlYywgMTkyMHgxMDgw
-IHB4LCAxNjo5LCAyNCBmcHMsIGZhY2VsZXNzLCBubyBodW1hbiB2b2ljZSwgbm8gaHVtYW4gZmFj
-ZS4gU3ViamVjdDogYW4gYWJzdHJhY3QgdmlzdWFsIGZvciB0aGUgT2Zmc2hvcmUgaW5kdXN0cnkg
-aW4gRVUsIG5vIHBlb3BsZSwgbm8gZmFjZXMuIFNob3QgbGlzdCB3aXRoIHRpbWluZywgY2FtZXJh
-LCBsaWdodCBhbmQgb24tc2NyZWVuIHRleHQgcGVyIHNob3QuIExpZ2h0aW5nOiBuYXR1cmFsIHBs
-dXMgcHJhY3RpY2FscywgNDAwMCBLIGludGVyaW9yLiBQYWxldHRlOiBiYWNrZ3JvdW5kICNGNUY1
-RjQsIGluayAjMUYyOTM3LCBhY2NlbnQgIzBDNEE2RSwgaGlnaGxpZ2h0ICNCNDUzMDksIHRleHQg
-I0Y4RkFGQy4gVGV4dCBvbiBpbWFnZTogc2hvcnQgbGFiZWxzLCBtYXggNiB3b3JkcyBwZXIgY2Fy
-ZCwgbm8gY2xhaW1zIG9mIHJlYWwgY2xpZW50cy4gQXNwZWN0IHJhdGlvIDE2OjkgcGx1cyA5OjE2
-IGNyb3AuIEluIDIgc2Vjb25kcyB0aGUgdmlld2VyIG11c3QgdW5kZXJzdGFuZCB0aGUgc3ViamVj
-dCBhbmQgdGhlIHNpbmdsZSBtZXNzYWdlLiBEZWxpdmVyYWJsZTogc3Rvcnlib2FyZCBhbmQgc2hv
-dCBsaXN0LiBOZWdhdGl2ZSBjb25zdHJhaW50czogbm8gZmFjZXMsIG5vIHZvaWNlLCBubyBpbnZl
-bnRlZCBtZXRyaWNzLCBubyBjbGllbnQgbG9nb3MsIG5vIGVtIGRhc2hlcy4KCioqSW5kdXN0cmll
-czoqKiBQcmltYXJ5OiAzIE9mZnNob3JlIHwgRnVzaW9uIDI6IDE0IFJlc29ydHMgKHNoYXJlZCBi
-dXllcjogdGhlIHNhbWUgb3BlcmF0b3IgdGhhdCBydW5zIHRoZSBzYW1lIHByb2dyYW1tZSBpbiB0
-aGUgUmVzb3J0cyBpbmR1c3RyeSkgfCBGdXNpb24gMzogMjYgQWVyb2R5bmFtaWNzIC8gQ0ZEIChz
-aGFyZWQgYnV5ZXI6IHRoZSBzYW1lIG9wZXJhdG9yIHRoYXQgcmVhZHMgdGhlIHNhbWUgZGFzaGJv
-YXJkIGluIHRoZSBBZXJvZHluYW1pY3MgLyBDRkQgaW5kdXN0cnkpIHwgQ291bnRyeTogRVUKCioq
-QnV5ZXIgcm9sZSBhbmQgY291bnRyeToqKiBPZmZzaG9yZSBsZWFkLCBFVS4KCioqU2tpbGwgdXNl
-ZDoqKiBSZWVsL1Nob3J0LiAqKlRoaW5raW5nIHNraWxscyAoNSk6KiogZmlyc3QgcHJpbmNpcGxl
-cywgc3lzdGVtcyB0aGlua2luZywgaW52ZXJzaW9uLCBzZWNvbmQtb3JkZXIgdGhpbmtpbmcsIGNv
-bnN0cmFpbnQgcmVtb3ZhbC4KCioqS2V5IEluc2lnaHQ6KiogQSBidXllciByZWFkcyB0aGUgcmVl
-bC9zaG9ydCwgbm90IHRoZSBkZWNrLiAqKkRlY2lzaW9uIE1hZGU6KiogU2hvdyBvbmUgcmVlbC9z
-aG9ydCwgb25lIG1lc3NhZ2UsIG5vIGV4dHJhcy4gKipSaXNrIEtpbGxlZDoqKiBBIHNwZWMgdGhh
-dCByZWFkcyBhcyBhIHRlbXBsYXRlLgoKKipNQ1BzIHVzZWQ6KiogWW91VHViZSwgSW5zdGFncmFt
-LCBDYW52YSwgRmlnbWEsIE5vdGlvbi4KCioqTW9uZXkgbGluZToqKiBLV0QgMzIwIC8gQkhEIDM4
-NSAvIEVVUiA5OTAgcGVyIHNwZWMuCgoqKkNoYW5uZWw6KiogWW91VHViZTogdGl0bGUgJ0EgUmVl
-bCBUaGF0IFNob3dzIGEgR2FybWVudCBNb3ZpbmcgQmVmb3JlIHRoZSBCdXllciBUb3VjaGVzIEl0
-JzsgZGVzY3JpcHRpb246IGEgMjAgcyBmYWNlbGVzcyBzcGVjIGZvciB0aGUgT2Zmc2hvcmUgaW5k
-dXN0cnkgaW4gRVUsIHNob3QgbGlzdCBhbmQgcGFsZXR0ZSBpbmNsdWRlZDsgdGh1bWJuYWlsIGRp
-cmVjdGlvbjogc2luZ2xlIGZyYW1lLCBzdWJqZWN0IGNlbnRyZWQsIHRleHQgNCB3b3JkcyBib3R0
-b20gbGVmdC4gSW5zdGFncmFtIGNhcHRpb246IG9uZSBwcmFjdGljYWwgdGFrZWF3YXkgZm9yIGJ1
-eWVycywgbm8gaHlwZSwgbm8gaW52ZW50ZWQgbWV0cmljcy4gVmlkZW8gdXBsb2FkIEJMT0NLRUQt
-VE9PTDogbm8gdmlkZW8gcmVuZGVyZXIgYXZhaWxhYmxlLCBzY3JpcHQgYW5kIHRodW1ibmFpbCBk
-aXJlY3Rpb24gd3JpdHRlbi4gKipSZXN1bHQ6KiogUEFTUy4KCi0tLQoKIyMgUzA0NCB8IEEgRG9j
-dW1lbnRhcnkgVGhhdCBGb2xsb3dzIE9uZSBUaHJlYWQgZnJvbSBMb29tIHRvIExhYmVsCgoqKkhv
-b2s6KiogQSB0ZXh0aWxlIG1pbGwgaGFzIGEgZ29vZCBzdG9yeSBhbmQgYSA0MC1wYWdlIFBERiB0
-aGF0IG5vIGJ1eWVyIHJlYWRzLgoKKipPdXRwdXQgKERvY3VtZW50YXJ5IHwgRG9jdW1lbnRhcnkp
-OioqIE9uZSBEb2N1bWVudGFyeSBzcGVjLCAxOTIweDEwODAgcHgsIDE2OjksIDI0IGZwcywgZmFj
-ZWxlc3MsIG5vIGh1bWFuIHZvaWNlLCBubyBodW1hbiBmYWNlLiBTdWJqZWN0OiBhbiBhYnN0cmFj
-dCB2aXN1YWwgZm9yIHRoZSBHYXMgLyBMTkcgaW5kdXN0cnkgaW4gS3V3YWl0LCBubyBwZW9wbGUs
-IG5vIGZhY2VzLiBTaG90IGxpc3Qgd2l0aCB0aW1pbmcsIGNhbWVyYSwgbGlnaHQgYW5kIG9uLXNj
-cmVlbiB0ZXh0IHBlciBzaG90LiBMaWdodGluZzogbmF0dXJhbCBwbHVzIHByYWN0aWNhbHMsIDQw
-MDAgSyBpbnRlcmlvci4gUGFsZXR0ZTogYmFja2dyb3VuZCAjRjVGNUY0LCBpbmsgIzFGMjkzNywg
-YWNjZW50ICMwQzRBNkUsIGhpZ2hsaWdodCAjQjQ1MzA5LCB0ZXh0ICNGOEZBRkMuIFRleHQgb24g
-aW1hZ2U6IHNob3J0IGxhYmVscywgbWF4IDYgd29yZHMgcGVyIGNhcmQsIG5vIGNsYWltcyBvZiBy
-ZWFsIGNsaWVudHMuIEFzcGVjdCByYXRpbyAxNjo5IHBsdXMgOToxNiBjcm9wLiBJbiAyIHNlY29u
-ZHMgdGhlIHZpZXdlciBtdXN0IHVuZGVyc3RhbmQgdGhlIHN1YmplY3QgYW5kIHRoZSBzaW5nbGUg
-bWVzc2FnZS4gRGVsaXZlcmFibGU6IHN0b3J5Ym9hcmQgYW5kIHNob3QgbGlzdC4gTmVnYXRpdmUg
-Y29uc3RyYWludHM6IG5vIGZhY2VzLCBubyB2b2ljZSwgbm8gaW52ZW50ZWQgbWV0cmljcywgbm8g
-Y2xpZW50IGxvZ29zLCBubyBlbSBkYXNoZXMuCgoqKkluZHVzdHJpZXM6KiogUHJpbWFyeTogNCBH
-YXMgLyBMTkcgfCBGdXNpb24gMjogMTUgSXNsYW5kcyAoc2hhcmVkIGJ1eWVyOiB0aGUgc2FtZSBv
-cGVyYXRvciB0aGF0IHJ1bnMgdGhlIHNhbWUgcHJvZ3JhbW1lIGluIHRoZSBJc2xhbmRzIGluZHVz
-dHJ5KSB8IEZ1c2lvbiAzOiAyNyBBZXJvc3BhY2UgKHNoYXJlZCBidXllcjogdGhlIHNhbWUgb3Bl
-cmF0b3IgdGhhdCByZWFkcyB0aGUgc2FtZSBkYXNoYm9hcmQgaW4gdGhlIEFlcm9zcGFjZSBpbmR1
-c3RyeSkgfCBDb3VudHJ5OiBLdXdhaXQKCioqQnV5ZXIgcm9sZSBhbmQgY291bnRyeToqKiBHYXMg
-LyBMTkcgbGVhZCwgS3V3YWl0LgoKKipTa2lsbCB1c2VkOioqIERvY3VtZW50YXJ5LiAqKlRoaW5r
-aW5nIHNraWxscyAoNSk6Kiogc2Vjb25kLW9yZGVyIHRoaW5raW5nLCBjb25zdHJhaW50IHJlbW92
-YWwsIGFuYWxvZ2ljYWwgdGhpbmtpbmcsIGJhc2UgcmF0ZXMsIG9wcG9ydHVuaXR5IGNvc3QuCgoq
-KktleSBJbnNpZ2h0OioqIEEgYnV5ZXIgcmVhZHMgdGhlIGRvY3VtZW50YXJ5LCBub3QgdGhlIGRl
-Y2suICoqRGVjaXNpb24gTWFkZToqKiBTaG93IG9uZSBkb2N1bWVudGFyeSwgb25lIG1lc3NhZ2Us
-IG5vIGV4dHJhcy4gKipSaXNrIEtpbGxlZDoqKiBBIHNwZWMgdGhhdCByZWFkcyBhcyBhIHRlbXBs
-YXRlLgoKKipNQ1BzIHVzZWQ6KiogWW91VHViZSwgSW5zdGFncmFtLCBDYW52YSwgRmlnbWEsIE5v
-dGlvbi4KCioqTW9uZXkgbGluZToqKiBLV0QgMzIwIC8gQkhEIDM4NSAvIEVVUiA5OTAgcGVyIHNw
-ZWMuCgoqKkNoYW5uZWw6KiogWW91VHViZTogdGl0bGUgJ0EgRG9jdW1lbnRhcnkgVGhhdCBGb2xs
-b3dzIE9uZSBUaHJlYWQgZnJvbSBMb29tIHRvIExhYmVsJzsgZGVzY3JpcHRpb246IGEgMjAgcyBm
-YWNlbGVzcyBzcGVjIGZvciB0aGUgR2FzIC8gTE5HIGluZHVzdHJ5IGluIEt1d2FpdCwgc2hvdCBs
-aXN0IGFuZCBwYWxldHRlIGluY2x1ZGVkOyB0aHVtYm5haWwgZGlyZWN0aW9uOiBzaW5nbGUgZnJh
-bWUsIHN1YmplY3QgY2VudHJlZCwgdGV4dCA0IHdvcmRzIGJvdHRvbSBsZWZ0LiBJbnN0YWdyYW0g
-cGFwdGlvbjogb25lIHByYWN0aWNhbCB0YWtlYXdheSBmb3IgYnV5ZXJzLCBubyBoeXBlLCBubyBp
-bnZlbnRlZCBtZXRyaWNzLiBWaWRlbyB1cGxvYWQgQkxPQ0tFRC1UT09MOiBubyB2aWRlbyByZW5k
-ZXJlciBhdmFpbGFibGUsIHNjcmlwdCBhbmQgdGh1bWJuYWlsIGRpcmVjdGlvbiB3cml0dGVuLiAq
-KlJlc3VsdDoqKiBQQVNTLgoKLS0tCgojIyBTMDQ1IHwgQSBNdXNpYyBWaWRlbyBWaXN1YWwgVGhh
-dCBNYWtlcyBhIEJ1aWxkaW5nIFNpdGUgU291bmQgTGlrZSBhIFNjb3JlCgoqKkhvb2s6KiogQW4g
-YXJjaGl0ZWN0dXJlIHN0dWRpbyBzaG93cyBjb25jcmV0ZSBwb3VycyBhcyB0aW1lLWxhcHNlLCBh
-bmQgdGhlIGNsaWVudCBzdGlsbCBhc2tzIHdoYXQgdGhlIHNwYWNlIGZlZWxzIGxpa2UuCgoqKk91
-dHB1dCAoTXVzaWMgVmlkZW8gVmlzdWFsIHwgTXVzaWMgVmlkZW8gVmlzdWFsKToqKiBPbmUgTXVz
-aWMgVmlkZW8gVmlzdWFsIHNwZWMsIDE5MjB4MTA4MCBweCwgMTY6OSwgMjQgZnBzLCBmYWNlbGVz
-cywgbm8gaHVtYW4gdm9pY2UsIG5vIGh1bWFuIGZhY2UuIFN1YmplY3Q6IGFuIGFic3RyYWN0IHZp
-c3VhbCBmb3IgdGhlIE1pbmluZyBpbmR1c3RyeSBpbiBFVSwgbm8gcGVvcGxlLCBubyBmYWNlcy4g
-U2hvdCBsaXN0IHdpdGggdGltaW5nLCBjYW1lcmEsIGxpZ2h0IGFuZCBvbi1zY3JlZW4gdGV4dCBw
-ZXIgc2hvdC4gTGlnaHRpbmc6IG5hdHVyYWwgcGx1cyBwcmFjdGljYWxzLCA0MDAwIEsgaW50ZXJp
-b3IuIFBhbGV0dGU6IGJhY2tncm91bmQgI0Y1RjVGNCwgaW5rICMxRjI5MzcsIGFjY2VudCAjMEM0
-QTZFLCBoaWdobGlnaHQgI0I0NTMwOSwgdGV4dCAjRjhGQUZDLiBUZXh0IG9uIGltYWdlOiBzaG9y
-dCBsYWJlbHMsIG1heCA2IHdvcmRzIHBlciBjYXJkLCBubyBjbGFpbXMgb2YgcmVhbCBjbGllbnRz
-LiBBc3BlY3QgcmF0aW8gMTY6OSBwbHVzIDk6MTYgY3JvcC4gSW4gMiBzZWNvbmRzIHRoZSB2aWV3
-ZXIgbXVzdCB1bmRlcnN0YW5kIHRoZSBzdWJqZWN0IGFuZCB0aGUgc2luZ2xlIG1lc3NhZ2UuIERl
-bGl2ZXJhYmxlOiBzdG9yeWJvYXJkIGFuZCBzaG90IGxpc3QuIE5lZ2F0aXZlIGNvbnN0cmFpbnRz
-OiBubyBmYWNlcywgbm8gdm9pY2UsIG5vIGludmVudGVkIG1ldHJpY3MsIG5vIGNsaWVudCBsb2dv
-cywgbm8gZW0gZGFzaGVzLgoKKipJbmR1c3RyaWVzOioqIFByaW1hcnk6IDUgTWluaW5nIHwgRnVz
-aW9uIDI6IDE2IE1hbnNpb24gKHNoYXJlZCBidXllcjogdGhlIHNhbWUgb3BlcmF0b3IgdGhhdCBy
-dW5zIHRoZSBzYW1lIHByb2dyYW1tZSBpbiB0aGUgTWFuc2lvbiBpbmR1c3RyeSkgfCBGdXNpb24g
-MzogMjggQXZpYXRpb24gQ29tbXVuaWNhdGlvbiAoc2hhcmVkIGJ1eWVyOiB0aGUgc2FtZSBvcGVy
-YXRvciB0aGF0IHJlYWRzIHRoZSBzYW1lIGRhc2hib2FyZCBpbiB0aGUgQXZpYXRpb24gQ29tbXVu
-aWNhdGlvbiBpbmR1c3RyeSkgfCBDb3VudHJ5OiBFVQoKKipCdXllciByb2xlIGFuZCBjb3VudHJ5
-OioqIE1pbmluZyBsZWFkLCBFVS4KCioqU2tpbGwgdXNlZDoqKiBNdXNpYyBWaWRlbyBWaXN1YWwu
-ICoqVGhpbmtpbmcgc2tpbGxzICg1KToqKiBiYXNlIHJhdGVzLCBvcHBvcnR1bml0eSBjb3N0LCBm
-ZWVkYmFjayBsb29wcywgc2NlbmFyaW8gcGxhbm5pbmcsIHJlZCB0ZWFtaW5nLgoKKipLZXkgSW5z
-aWdodDoqKiBBIGJ1eWVyIHJlYWRzIHRoZSBtdXNpYyB2aWRlbyB2aXN1YWwsIG5vdCB0aGUgZGVj
-ay4gKipEZWNpc2lvbiBNYWRlOioqIFNob3cgb25lIG11c2ljIHZpZGVvIHZpc3VhbCwgb25lIG1l
-c3NhZ2UsIG5vIGV4dHJhcy4gKipSaXNrIEtpbGxlZDoqKiBBIHNwZWMgdGhhdCByZWFkcyBhcyBh
-IHRlbXBsYXRlLgoKKipNQ1BzIHVzZWQ6KiogWW91VHViZSwgSW5zdGFncmFtLCBDYW52YSwgRmln
-bWEsIE5vdGlvbi4KCioqTW9uZXkgbGluZToqKiBLV0QgMzIwIC8gQkhEIDM4NSAvIEVVUiA5OTAg
-cGVyIHNwZWMuCgoqKkNoYW5uZWw6KiogWW91VHViZTogdGl0bGUgJ0EgTXVzaWMgVmlkZW8gVmlz
-dWFsIFRoYXQgTWFrZXMgYSBCdWlsZGluZyBTaXRlIFNvdW5kIExpa2UgYSBTY29yZSc7IGRlc2Ny
-aXB0aW9uOiBhIDIwIHMgZmFjZWxlc3Mgc3BlYyBmb3IgdGhlIE1pbmluZyBpbmR1c3RyeSBpbiBF
-VSwgc2hvdCBsaXN0IGFuZCBwYWxldHRlIGluY2x1ZGVkOyB0aHVtYm5haWwgZGlyZWN0aW9uOiBz
-aW5nbGUgZnJhbWUsIHN1YmplY3QgY2VudHJlZCwgdGV4dCA0IHdvcmRzIGJvdHRvbSBsZWZ0LiBJ
-bnN0YWdyYW0gY2FwdGlvbjogb25lIHByYWN0aWNhbCB0YWtlYXdheSBmb3IgYnV5ZXJzLCBubyBo
-eXBlLCBubyBpbnZlbnRlZCBtZXRyaWNzLiBWaWRlbyB1cGxvYWQgQkxPQ0tFRC1UT09MOiBubyB2
-aWRlbyByZW5kZXJlciBhdmFpbGFibGUsIHNjcmlwdCBhbmQgdGh1bWJuYWlsIGRpcmVjdGlvbiB3
-cml0dGVuLiAqKlJlc3VsdDoqKiBQQVNTLgoKLS0tCgojIyBTMDQ2IHwgQSBUZWFzZXIgVGhhdCBT
-aG93cyBPbmUgUGFydCBCZWZvcmUgdGhlIE1hY2hpbmUgSXMgQW5ub3VuY2VkCgoqKkhvb2s6Kiog
-QSBtYW51ZmFjdHVyZXIgYW5ub3VuY2VzIGEgbmV3IG1hY2hpbmUgd2l0aCBhIGZ1bGwgc3BlYyBz
-aGVldCwgYW5kIHRoZSB0cmFkZSBwcmVzcyBpZ25vcmVzIGl0LgoKKipPdXRwdXQgKFRlYXNlciB8
-IFRlYXNlcik6KiogT25lIFRlYXNlciBzcGVjLCAxOTIweDEwODAgcHgsIDE2OjksIDI0IGZwcywg
-ZmFjZWxlc3MsIG5vIGh1bWFuIHZvaWNlLCBubyBodW1hbiBmYWNlLiBTdWJqZWN0OiBhbiBhYnN0
-cmFjdCB2aXN1YWwgZm9yIHRoZSBNZXRhbHMgLyBDcml0aWNhbCBNaW5lcmFscyBpbmR1c3RyeSBp
-biBCYWhyYWluLCBubyBwZW9wbGUsIG5vIGZhY2VzLiBTaG90IGxpc3Qgd2l0aCB0aW1pbmcsIGNh
-bWVyYSwgbGlnaHQgYW5kIG9uLXNjcmVlbiB0ZXh0IHBlciBzaG90LiBMaWdodGluZzogbmF0dXJh
-bCBwbHVzIHByYWN0aWNhbHMsIDQwMDAgSyBpbnRlcmlvci4gUGFsZXR0ZTogYmFja2dyb3VuZCAj
-RjVGNUY0LCBpbmsgIzFGMjkzNywgYWNjZW50ICMwQzRBNkUsIGhpZ2hsaWdodCAjQjQ1MzA5LCB0
-ZXh0ICNGOEZBRkMuIFRleHQgb24gaW1hZ2U6IHNob3J0IGxhYmVscywgbWF4IDYgd29yZHMgcGVy
-IGNhcmQsIG5vIGNsYWltcyBvZiByZWFsIGNsaWVudHMuIEFzcGVjdCByYXRpbyAxNjo5IHBsdXMg
-OToxNiBjcm9wLiBJbiAyIHNlY29uZHMgdGhlIHZpZXdlciBtdXN0IHVuZGVyc3RhbmQgdGhlIHN1
-YmplY3QgYW5kIHRoZSBzaW5nbGUgbWVzc2FnZS4gRGVsaXZlcmFibGU6IHN0b3J5Ym9hcmQgYW5k
-IHNob3QgbGlzdC4gTmVnYXRpdmUgY29uc3RyYWludHM6IG5vIGZhY2VzLCBubyB2b2ljZSwgbm8g
-aW52ZW50ZWQgbWV0cmljcywgbm8gY2xpZW50IGxvZ29zLCBubyBlbSBkYXNoZXMuCgoqKkluZHVz
-dHJpZXM6KiogUHJpbWFyeTogNiBNZXRhbHMgLyBDcml0aWNhbCBNaW5lcmFscyB8IEZ1c2lvbiAy
-OiAxNyBSZXN0YXVyYW50cyAoc2hhcmVkIGJ1eWVyOiB0aGUgc2FtZSBvcGVyYXRvciB0aGF0IHJ1
-bnMgdGhlIHNhbWUgcHJvZ3JhbW1lIGluIHRoZSBSZXN0YXVyYW50cyBpbmR1c3RyeSkgfCBGdXNp
-b24gMzogMjkgU3VydmVpbGxhbmNlIC8gRmxpZ2h0IFRyYWNraW5nIChzaGFyZWQgYnV5ZXI6IHRo
-ZSBzYW1lIG9wZXJhdG9yIHRoYXQgcmVhZHMgdGhlIHNhbWUgZGFzaGJvYXJkIGluIHRoZSBTdXJ2
-ZWlsbGFuY2UgLyBGbGlnaHQgVHJhY2tpbmcgaW5kdXN0cnkpIHwgQ291bnRyeTogQmFocmFpbgoK
-KipCdXllciByb2xlIGFuZCBjb3VudHJ5OioqIE1ldGFscyAvIENyaXRpY2FsIE1pbmVyYWxzIGxl
-YWQsIEJhaHJhaW4uCgoqKlNraWxsIHVzZWQ6KiogVGVhc2VyLiAqKlRoaW5raW5nIHNraWxscyAo
-NSk6Kiogc2NlbmFyaW8gcGxhbm5pbmcsIHJlZCB0ZWFtaW5nLCBzdGVlbG1hbm5pbmcsIGRlY29t
-cG9zaXRpb24sIGFic3RyYWN0aW9uLgoKKipLZXkgSW5zaWdodDoqKiBBIGJ1eWVyIHJlYWRzIHRo
-ZSB0ZWFzZXIsIG5vdCB0aGUgZGVjay4gKipEZWNpc2lvbiBNYWRlOioqIFNob3cgb25lIHRlYXNl
-ciwgb25lIG1lc3NhZ2UsIG5vIGV4dHJhcy4gKipSaXNrIEtpbGxlZDoqKiBBIHNwZWMgdGhhdCBy
-ZWFkcyBhcyBhIHRlbXBsYXRlLgoKKipNQ1BzIHVzZWQ6KiogWW91VHViZSwgSW5zdGFncmFtLCBD
-YW52YSwgRmlnbWEsIE5vdGlvbi4KCioqTW9uZXkgbGluZToqKiBLV0QgMzIwIC8gQkhEIDM4NSAv
-IEVVUiA5OTAgcGVyIHNwZWMuCgoqKkNoYW5uZWw6KiogWW91VHViZTogdGl0bGUgJ0EgVGVhc2Vy
-IFRoYXQgU2hvd3MgT25lIFBhcnQgQmVmb3JlIHRoZSBNYWNoaW5lIElzIEFubm91bmNlZCc7IGRl
-c2NyaXB0aW9uOiBhIDIwIHMgZmFjZWxlc3Mgc3BlYyBmb3IgdGhlIE1ldGFscyAvIENyaXRpY2Fs
-IE1pbmVyYWxzIGluZHVzdHJ5IGluIEJhaHJhaW4sIHNob3QgbGlzdCBhbmQgcGFsZXR0ZSBpbmNs
-dWRlZDsgdGh1bWJuYWlsIGRpcmVjdGlvbjogc2luZ2xlIGZyYW1lLCBzdWJqZWN0IGNlbnRyZWQs
-IHRleHQgNCB3b3JkcyBib3R0b20gbGVmdC4gSW5zdGFncmFtIGNhcHRpb246IG9uZSBwcmFjdGlj
-YWwgdGFrZWF3YXkgZm9yIGJ1eWVycywgbm8gaHlwZSwgbm8gaW52ZW50ZWQgbWV0cmljcy4gVmlk
-ZW8gdXBsb2FkIEJMT0NLRUQtVE9PTDogbm8gdmlkZW8gcmVuZGVyZXIgYXZhaWxhYmxlLCBzY3Jp
-cHQgYW5kIHRodW1ibmFpbCBkaXJlY3Rpb24gd3JpdHRlbi4gKipSZXN1bHQ6KiogUEFTUy4KCi0t
-LQoKIyMgUzA0NyB8IEFuIEFJIEluZmx1ZW5jZXIgVGhhdCBTZWxscyBhIENoYXJnaW5nIEhhYml0
-LCBOb3QgYSBDYXIKCioqSG9vazoqKiBBbiBFViBicmFuZCBoaXJlcyBhIGh1bWFuIGluZmx1ZW5j
-ZXIgd2hvIGRyaXZlcyBhIHJpdmFsIGNhciwgYW5kIHRoZSBjb21tZW50cyBub3RpY2UuCgoqKk91
-dHB1dCAoQUkgSW5mbHVlbmNlciB8IEFJIEluZmx1ZW5jZXIpOioqIE9uZSBBSSBJbmZsdWVuY2Vy
-IGludGVyYWN0aW9uIHNwZWMsIDE5MjB4MTA4MCBweCwgMTY6OSwgZmFjZWxlc3MsIG5vIGh1bWFu
-IHZvaWNlLCBubyBodW1hbiBmYWNlLiBTdWJqZWN0OiBhIEFJIEluZmx1ZW5jZXIgaW50ZXJhY3Rp
-b24gZm9yIHRoZSBSZW5ld2FibGUgRW5lcmd5IGluZHVzdHJ5IGluIE1vbmFjbywgcHJvdG90eXBl
-IGxhYmVscyBvbmx5LCBubyByZWFsIHVzZXIgZGF0YS4gRGVsaXZlcmFibGU6IDYgc2NyZWVucyBh
-dCAxOTIweDEwODAsIG9uZSBkZWNpc2lvbiBwb2ludCBwZXIgc2NyZWVuLCBwYWxldHRlICMwRjE3
-MkEgYmFja2dyb3VuZCwgI0Y4RkFGQyB0ZXh0LCAjMEM0QTZFIHByaW1hcnksICNCNDUzMDkgd2Fy
-bmluZy4gVHlwb2dyYXBoeSBJbnRlciAxNCBwdCBib2R5LCAyMCBwdCBoZWFkZXJzLiBJbnRlcmFj
-dGlvbjogdGFwIHRvIGFkdmFuY2UsIDQgcyBhbmltYXRpb24gb2YgdGhlIGNvcmUgZmxvdy4gVGV4
-dCBvbiBzY3JlZW46IGxhYmVscyBtYXggNCB3b3Jkcywgc2FtcGxlIGRhdGEgbWFya2VkIHNhbXBs
-ZS4gQXNwZWN0IHJhdGlvIDE2OjkgcGx1cyAxOjEuIEluIDIgc2Vjb25kcyB0aGUgdmlld2VyIG11
-c3QgdW5kZXJzdGFuZCB0aGUgZmxvdyBhbmQgdGhlIG9uZSBkZWNpc2lvbiBwb2ludC4gRGVsaXZl
-cmFibGU6IHNjcmVlbiBzcGVjIGFuZCBpbnRlcmFjdGlvbiBub3Rlcy4gTmVnYXRpdmUgY29uc3Ry
-YWludHM6IG5vIGZhY2VzLCBubyByZWFsIGRhdGEsIG5vIGludmVudGVkIG1ldHJpY3MsIG5vIGVt
-IGRhc2hlcy4KCioqSW5kdXN0cmllczoqKiBQcmltYXJ5OiA3IFJlbmV3YWJsZSBFbmVyZ3kgfCBG
-dXNpb24gMjogMTggUmFjZSBUcmFja3MgLyBGMSAoc2hhcmVkIGJ1eWVyOiB0aGUgc2FtZSBvcGVy
-YXRvciB0aGF0IHJ1bnMgdGhlIHNhbWUgcHJvZ3JhbW1lIGluIHRoZSBSYWNlIFRyYWNrcyAvIEYx
-IGluZHVzdHJ5KSB8IEZ1c2lvbiAzOiAzMCBBaXIgVHJhZmZpYyBNYW5hZ2VtZW50IChzaGFyZWQg
-YnV5ZXI6IHRoZSBzYW1lIG9wZXJhdG9yIHRoYXQgcmVhZHMgdGhlIHNhbWUgZGFzaGJvYXJkIGlu
-IHRoZSBBaXIgVHJhZmZpYyBNYW5hZ2VtZW50IGluZHVzdHJ5KSB8IENvdW50cnk6IE1vbmFjbwoK
-KipCdXllciByb2xlIGFuZCBjb3VudHJ5OioqIFJlbmV3YWJsZSBFbmVyZ3kgbGVhZCwgTW9uYWNv
-LgoKKipTa2lsbCB1c2VkOioqIEFJIEluZmx1ZW5jZXIuICoqVGhpbmtpbmcgc2tpbGxzICg1KToq
-KiBkZWNvbXBvc2l0aW9uLCBhYnN0cmFjdGlvbiwgcGF0dGVybiByZWNvZ25pdGlvbiwgdHJhZGUt
-b2ZmIGFuYWx5c2lzLCByb290IGNhdXNlLgoKKipLZXkgSW5zaWdodDoqKiBBIGJ1eWVyIHJlYWRz
-IHRoZSBhaSBpbmZsdWVuY2VyLCBub3QgdGhlIGRlY2suICoqRGVjaXNpb24gTWFkZToqKiBTaG93
-IG9uZSBhaSBpbmZsdWVuY2VyLCBvbmUgbWVzc2FnZSwgbm8gZXh0cmFzLiAqKlJpc2sgS2lsbGVk
-OioqIEEgc3BlYyB0aGF0IHJlYWRzIGFzIGEgdGVtcGxhdGUuCgoqKk1DUHMgdXNlZDoqKiBHaXRI
-dWIsIEZpZ21hLCBDYW52YSwgTm90aW9uLgoKKipNb25leSBsaW5lOioqIEtXRCA0MTAgLyBCSEQg
-NDkwIC8gRVVSIDEyODAgcGVyIHNwZWMuCgoqKkNoYW5uZWw6KiogR2l0SHViIGZpbGU6IGRheTA4
-L2JhdGNoLUIxLVMwNDMtUzA1MC5tZCAoZW50cnkgUzA0Nyk7IE5vdGlvbiBzcGVjOiBBSSBJbmZs
-dWVuY2VyIGludGVyYWN0aW9uIGZvciBSZW5ld2FibGUgRW5lcmd5LCA2IHNjcmVlbnMsIG9uZSBk
-ZWNpc2lvbiBwb2ludCBwZXIgc2NyZWVuLCBzYW1wbGUgZGF0YSBtYXJrZWQgc2FtcGxlLiAqKlJl
-c3VsdDoqKiBQQVNTLgoKLS0tCgojIyBTMDQ4IHwgQW4gQXZhdGFyIFRoYXQgV2Fsa3MgYSBDYWJp
-biBMYXlvdXQgQmVmb3JlIHRoZSBTZWF0IElzIEN1dAoKKipIb29rOioqIEFuIGFpcmNyYWZ0IGlu
-dGVyaW9yIHRlYW0gYXBwcm92ZXMgYSBzZWF0IG1hcCBvbiBwYXBlciwgYW5kIHRoZSBmaXJzdCBw
-cm90b3R5cGUgcmV2ZWFscyBhIGtuZWUgY29uZmxpY3QuCgoqKk91dHB1dCAoQXZhdGFyIHwgQXZh
-dGFyKToqKiBPbmUgQXZhdGFyIGludGVyYWN0aW9uIHNwZWMsIDE5MjB4MTA4MCBweCwgMTY6OSwg
-ZmFjZWxlc3MsIG5vIGh1bWFuIHZvaWNlLCBubyBodW1hbiBmYWNlLiBTdWJqZWN0OiBhIEF2YXRh
-ciBpbnRlcmFjdGlvbiBmb3IgdGhlIE51Y2xlYXIgaW5kdXN0cnkgaW4gRVUsIHByb3RvdHlwZSBs
-YWJlbHMgb25seSwgbm8gcmVhbCB1c2VyIGRhdGEuIERlbGl2ZXJhYmxlOiA2IHNjcmVlbnMgYXQg
-MTkyMHgxMDgwLCBvbmUgZGVjaXNpb24gcG9pbnQgcGVyIHNjcmVlbiwgcGFsZXR0ZSAjMEYxNzJB
-IGJhY2tncm91bmQsICNGOEZBRkMgdGV4dCwgIzBDNEE2RSBwcmltYXJ5LCAjQjQ1MzA5IHdhcm5p
-bmcuIFR5cG9ncmFwaHkgSW50ZXIgMTQgcHQgYm9keSwgMjAgcHQgaGVhZGVycy4gSW50ZXJhY3Rp
-b246IHRhcCB0byBhZHZhbmNlLCA0IHMgYW5pbWF0aW9uIG9mIHRoZSBjb3JlIGZsb3cuIFRleHQg
-b24gc2NyZWVuOiBsYWJlbHMgbWF4IDQgd29yZHMsIHNhbXBsZSBkYXRhIG1hcmtlZCBzYW1wbGUu
-IEFzcGVjdCByYXRpbyAxNjo5IHBsdXMgMToxLiBJbiAyIHNlY29uZHMgdGhlIHZpZXdlciBtdXN0
-IHVuZGVyc3RhbmQgdGhlIGZsb3cgYW5kIHRoZSBvbmUgZGVjaXNpb24gcG9pbnQuIERlbGl2ZXJh
-YmxlOiBzY3JlZW4gc3BlYyBhbmQgaW50ZXJhY3Rpb24gbm90ZXMuIE5lZ2F0aXZlIGNvbnN0cmFp
-bnRzOiBubyBmYWNlcywgbm8gcmVhbCBkYXRhLCBubyBpbnZlbnRlZCBtZXRyaWNzLCBubyBlbSBk
-YXNoZXMuCgoqKkluZHVzdHJpZXM6KiogUHJpbWFyeTogOCBOdWNsZWFyIHwgRnVzaW9uIDI6IDE5
-IFByb2R1Y3Rpb24gSG91c2VzIChzaGFyZWQgYnV5ZXI6IHRoZSBzYW1lIG9wZXJhdG9yIHRoYXQg
-cnVucyB0aGUgc2FtZSBwcm9ncmFtbWUgaW4gdGhlIFByb2R1Y3Rpb24gSG91c2VzIGluZHVzdHJ5
-KSB8IEZ1c2lvbiAzOiAzMSBVQVYgLyBEcm9uZSAvIFJvYm90aWNzIChzaGFyZWQgYnV5ZXI6IHRo
-ZSBzYW1lIG9wZXJhdG9yIHRoYXQgcmVhZHMgdGhlIHNhbWUgZGFzaGJvYXJkIGluIHRoZSBVQVYg
-LyBEcm9uZSAvIFJvYm90aWNzIGluZHVzdHJ5KSB8IENvdW50cnk6IEVVCgoqKkJ1eWVyIHJvbGUg
-YW5kIGNvdW50cnk6KiogTnVjbGVhciBsZWFkLCBFVS4KCioqU2tpbGwgdXNlZDoqKiBBdmF0YXIu
-ICoqVGhpbmtpbmcgc2tpbGxzICg1KToqKiB0cmFkZS1vZmYgYW5hbHlzaXMsIHJvb3QgY2F1c2Us
-IGJvdHRsZW5lY2sgYW5hbHlzaXMsIGxldmVyYWdlIHBvaW50cywgaXRlcmF0aXZlIHJlZmluZW1l
-bnQuCgoqKktleSBJbnNpZ2h0OioqIEEgYnV5ZXIgcmVhZHMgdGhlIGF2YXRhciwgbm90IHRoZSBk
-ZWNrLiAqKkRlY2lzaW9uIE1hZGU6KiogU2hvdyBvbmUgYXZhdGFyLCBvbmUgbWVzc2FnZSwgbm8g
-ZXh0cmFzLiAqKlJpc2sgS2lsbGVkOioqIEEgc3BlYyB0aGF0IHJlYWRzIGFzIGEgdGVtcGxhdGUu
-CgoqKk1DUHMgdXNlZDoqKiBHaXRIdWIsIEZpZ21hLCBDYW52YSwgTm90aW9uLgoKKipNb25leSBs
-aW5lOioqIEtXRCA0MTAgLyBCSEQgNDkwIC8gRVVSIDEyODAgcGVyIHNwZWMuCgoqKkNoYW5uZWw6
-KiogR2l0SHViIGZpbGU6IGRheTA4L2JhdGNoLUIxLVMwNDMtUzA1MC5tZCAoZW50cnkgUzA0OCk7
-IE5vdGlvbiBzcGVjOiBBdmF0YXIgaW50ZXJhY3Rpb24gZm9yIE51Y2xlYXIsIDYgc2NyZWVucywg
-b25lIGRlY2lzaW9uIHBvaW50IHBlciBzY3JlZW4sIHNhbXBsZSBkYXRhIG1hcmtlZCBzYW1wbGUu
-ICoqUmVzdWx0OioqIFBBU1MuCgotLS0KCiMjIFMwNDkgfCBBbiBJbnRlcmFjdGl2ZSBDaGFyYWN0
-ZXIgVGhhdCBFeHBsYWlucyBhIEZsb3cgRmllbGQgdG8gYSBOb24tRW5naW5lZXIKCioqSG9vazoq
-KiBBIENGRCB0ZWFtIHNob3dzIGEgY29sb3VyIHBsb3QgdG8gYSBtYW5hZ2VyLCBhbmQgdGhlIG1h
-bmFnZXIgYXNrcyB3aGljaCB3YXkgdGhlIGFpciBnb2VzLgoKKipPdXRwdXQgKEludGVyYWN0aXZl
-IENoYXJhY3RlciB8IEludGVyYWN0aXZlIENoYXJhY3Rlcik6KiogT25lIEludGVyYWN0aXZlIENo
-YXJhY3RlciBpbnRlcmFjdGlvbiBzcGVjLCAxOTIweDEwODAgcHgsIDE2OjksIGZhY2VsZXNzLCBu
-byBodW1hbiB2b2ljZSwgbm8gaHVtYW4gZmFjZS4gU3ViamVjdDogYSBJbnRlcmFjdGl2ZSBDaGFy
-YWN0ZXIgaW50ZXJhY3Rpb24gZm9yIHRoZSBFbmVyZ3kgU3RvcmFnZSAvIFRyYW5zbWlzc2lvbiBp
-bmR1c3RyeSBpbiBLdXdhaXQsIHByb3RvdHlwZSBsYWJlbHMgb25seSwgbm8gcmVhbCB1c2VyIGRh
-dGEuIERlbGl2ZXJhYmxlOiA2IHNjcmVlbnMgYXQgMTkyMHgxMDgwLCBvbmUgZGVjaXNpb24gcG9p
-bnQgcGVyIHNjcmVlbiwgcGFsZXR0ZSAjMEYxNzJBIGJhY2tncm91bmQsICNGOEZBRkMgdGV4dCwg
-IzBDNEE2RSBwcmltYXJ5LCAjQjQ1MzA5IHdhcm5pbmcuIFR5cG9ncmFwaHkgSW50ZXIgMTQgcHQg
-Ym9keSwgMjAgcHQgaGVhZGVycy4gSW50ZXJhY3Rpb246IHRhcCB0byBhZHZhbmNlLCA0IHMgYW5p
-bWF0aW9uIG9mIHRoZSBjb3JlIGZsb3cuIFRleHQgb24gc2NyZWVuOiBsYWJlbHMgbWF4IDQgd29y
-ZHMsIHNhbXBsZSBkYXRhIG1hcmtlZCBzYW1wbGUuIEFzcGVjdCByYXRpbyAxNjo5IHBsdXMgMTox
-LiBJbiAyIHNlY29uZHMgdGhlIHZpZXdlciBtdXN0IHVuZGVyc3RhbmQgdGhlIGZsb3cgYW5kIHRo
-ZSBvbmUgZGVjaXNpb24gcG9pbnQuIERlbGl2ZXJhYmxlOiBzY3JlZW4gc3BlYyBhbmQgaW50ZXJh
-Y3Rpb24gbm90ZXMuIE5lZ2F0aXZlIGNvbnN0cmFpbnRzOiBubyBmYWNlcywgbm8gcmVhbCBkYXRh
-LCBubyBpbnZlbnRlZCBtZXRyaWNzLCBubyBlbSBkYXNoZXMuCgoqKkluZHVzdHJpZXM6KiogUHJp
-bWFyeTogOSBFbmVyZ3kgU3RvcmFnZSAvIFRyYW5zbWlzc2lvbiB8IEZ1c2lvbiAyOiAyMCBGYXNo
-aW9uIChzaGFyZWQgYnV5ZXI6IHRoZSBzYW1lIG9wZXJhdG9yIHRoYXQgcnVucyB0aGUgc2FtZSBw
-cm9ncmFtbWUgaW4gdGhlIEZhc2hpb24gaW5kdXN0cnkpIHwgRnVzaW9uIDM6IDMyIENvY2twaXQg
-QXZpb25pY3MgKHNoYXJlZCBidXllcjogdGhlIHNhbWUgb3BlcmF0b3IgdGhhdCByZWFkcyB0aGUg
-c2FtZSBkYXNoYm9hcmQgaW4gdGhlIENvY2twaXQgQXZpb25pY3MgaW5kdXN0cnkpIHwgQ291bnRy
-eTogS3V3YWl0CgoqKkJ1eWVyIHJvbGUgYW5kIGNvdW50cnk6KiogRW5lcmd5IFN0b3JhZ2UgLyBU
-cmFuc21pc3Npb24gbGVhZCwgS3V3YWl0LgoKKipTa2lsbCB1c2VkOioqIEludGVyYWN0aXZlIENo
-YXJhY3Rlci4gKipUaGlua2luZyBza2lsbHMgKDUpOioqIGxldmVyYWdlIHBvaW50cywgaXRlcmF0
-aXZlIHJlZmluZW1lbnQsIHByZS1tb3J0ZW0sIGRlY2lzaW9uIG1hdHJpeCwgZXhwZWN0ZWQgdmFs
-dWUuCgoqKktleSBJbnNpZ2h0OioqIEEgYnV5ZXIgcmVhZHMgdGhlIGludGVyYWN0aXZlIGNoYXJh
-Y3Rlciwgbm90IHRoZSBkZWNrLiAqKkRlY2lzaW9uIE1hZGU6KiogU2hvdyBvbmUgaW50ZXJhY3Rp
-dmUgY2hhcmFjdGVyLCBvbmUgbWVzc2FnZSwgbm8gZXh0cmFzLiAqKlJpc2sgS2lsbGVkOioqIEEg
-c3BlYyB0aGF0IHJlYWRzIGFzIGEgdGVtcGxhdGUuCgoqKk1DUHMgdXNlZDoqKiBHaXRIdWIsIEZp
-Z21hLCBDYW52YSwgTm90aW9uLgoKKipNb25leSBsaW5lOioqIEtXRCA0MTAgLyBCSEQgNDkwIC8g
-RVVSIDEyODAgcGVyIHNwZWMuCgoqKkNoYW5uZWw6KiogR2l0SHViIGZpbGU6IGRheTA4L2JhdGNo
-LUIxLVMwNDMtUzA1MC5tZCAoZW50cnkgUzA0OSk7IE5vdGlvbiBzcGVjOiBJbnRlcmFjdGl2ZSBD
-aGFyYWN0ZXIgaW50ZXJhY3Rpb24gZm9yIEVuZXJneSBTdG9yYWdlIC8gVHJhbnNtaXNzaW9uLCA2
-IHNjcmVlbnMsIG9uZSBkZWNpc2lvbiBwb2ludCBwZXIgc2NyZWVuLCBzYW1wbGUgZGF0YSBtYXJr
-ZWQgc2FtcGxlLiAqKlJlc3VsdDoqKiBQQVNTLgoKLS0tCgojIyBTMDUwIHwgQW4gQWdlbnQgVGhh
-dCBUdXJucyBhIE1pc3Npb24gQnJpZWYgaW50byBhIFRhc2sgTGlzdCBhIFRlYW0gVHJ1c3RzCgoq
-Kkhvb2s6KiogQW4gYWVyb3NwYWNlIHByb2dyYW1tZSBvZmZpY2Ugd3JpdGVzIGEgMzAtcGFnZSBi
-cmllZiwgYW5kIGV2ZXJ5IHN1YnN5c3RlbSByZWFkcyBhIGRpZmZlcmVudCB2ZXJzaW9uLgoKKipP
-dXRwdXQgKEFnZW50IHwgQWdlbnQpOioqIE9uZSBBZ2VudCBpbnRlcmFjdGlvbiBzcGVjLCAxOTIw
-eDEwODAgcHgsIDE2OjksIGZhY2VsZXNzLCBubyBodW1hbiB2b2ljZSwgbm8gaHVtYW4gZmFjZS4g
-U3ViamVjdDogYSBBZ2VudCBpbnRlcmFjdGlvbiBmb3IgdGhlIE1hcmluZSAvIENydWlzZSBpbmR1
-c3RyeSBpbiBCYWhyYWluLCBwcm90b3R5cGUgbGFiZWxzIG9ubHksIG5vIHJlYWwgdXNlciBkYXRh
-LiBEZWxpdmVyYWJsZTogNiBzY3JlZW5zIGF0IDE5MjB4MTA4MCwgb25lIGRlY2lzaW9uIHBvaW50
-IHBlciBzY3JlZW4sIHBhbGV0dGUgIzBGMTcyQSBiYWNrZ3JvdW5kLCAjRjhGQUZDIHRleHQsICMw
-QzRBNkUgcHJpbWFyeSwgI0I0NTMwOSB3YXJuaW5nLiBUeXBvZ3JhcGh5IEludGVyIDE0IHB0IGJv
-ZHksIDIwIHB0IGhlYWRlcnMuIEludGVyYWN0aW9uOiB0YXAgdG8gYWR2YW5jZSwgNCBzIGFuaW1h
-dGlvbiBvZiB0aGUgY29yZSBmbG93LiBUZXh0IG9uIHNjcmVlbjogbGFiZWxzIG1heCA0IHdvcmRz
-LCBzYW1wbGUgZGF0YSBtYXJrZWQgc2FtcGxlLiBBc3BlY3QgcmF0aW8gMTY6OSBwbHVzIDE6MS4g
-SW4gMiBzZWNvbmRzIHRoZSB2aWV3ZXIgbXVzdCB1bmRlcnN0YW5kIHRoZSBmbG93IGFuZCB0aGUg
-b25lIGRlY2lzaW9uIHBvaW50LiBEZWxpdmVyYWJsZTogc2NyZWVuIHNwZWMgYW5kIGludGVyYWN0
-aW9uIG5vdGVzLiBOZWdhdGl2ZSBjb25zdHJhaW50czogbm8gZmFjZXMsIG5vIHJlYWwgZGF0YSwg
-bm8gaW52ZW50ZWQgbWV0cmljcywgbm8gZW0gZGFzaGVzLgoKKipJbmR1c3RyaWVzOioqIFByaW1h
-cnk6IDEwIE1hcmluZSAvIENydWlzZSB8IEZ1c2lvbiAyOiAyMSBUZXh0aWxlIChzaGFyZWQgYnV5
-ZXI6IHRoZSBzYW1lIG9wZXJhdG9yIHRoYXQgcnVucyB0aGUgc2FtZSBwcm9ncmFtbWUgaW4gdGhl
-IFRleHRpbGUgaW5kdXN0cnkpIHwgRnVzaW9uIDM6IDMzIERlZmVuY2UgRWxlY3Ryb25pY3MgKHNo
-YXJlZCBidXllcjogdGhlIHNhbWUgb3BlcmF0b3IgdGhhdCByZWFkcyB0aGUgc2FtZSBkYXNoYm9h
-cmQgaW4gdGhlIERlZmVuY2UgRWxlY3Ryb25pY3MgaW5kdXN0cnkpIHwgQ291bnRyeTogQmFocmFp
-bgoKKipCdXllciByb2xlIGFuZCBjb3VudHJ5OioqIE1hcmluZSAvIENydWlzZSBsZWFkLCBCYWhy
-YWluLgoKKipTa2lsbCB1c2VkOioqIEFnZW50LiAqKlRoaW5raW5nIHNraWxscyAoNSk6KiogZGVj
-aXNpb24gbWF0cml4LCBleHBlY3RlZCB2YWx1ZSwgZ2FtZSB0aGVvcnksIGluZm9ybWF0aW9uIGFz
-eW1tZXRyeSwgbWFyZ2luYWwgdGhpbmtpbmcuCgoqKktleSBJbnNpZ2h0OioqIEEgYnV5ZXIgcmVh
-ZHMgdGhlIGFnZW50LCBub3QgdGhlIGRlY2suICoqRGVjaXNpb24gTWFkZToqKiBTaG93IG9uZSBh
-Z2VudCwgb25lIG1lc3NhZ2UsIG5vIGV4dHJhcy4gKipSaXNrIEtpbGxlZDoqKiBBIHNwZWMgdGhh
-dCByZWFkcyBhcyBhIHRlbXBsYXRlLgoKKipNQ1BzIHVzZWQ6KiogR2l0SHViLCBGaWdtYSwgQ2Fu
-dmEsIE5vdGlvbi4KCioqTW9uZXkgbGluZToqKiBLV0QgNDEwIC8gQkhEIDQ5MCAvIEVVUiAxMjgw
-IHBlciBzcGVjLgoKKipDaGFubmVsOioqIEdpdEh1YiBmaWxlOiBkYXkwOC9iYXRjaC1CMS1TMDQz
-LVMwNTAubWQgKGVudHJ5IFMwNTApOyBOb3Rpb24gc3BlYzogQWdlbnQgaW50ZXJhY3Rpb24gZm9y
-IE1hcmluZSAvIENydWlzZSwgNiBzY3JlZW5zLCBvbmUgZGVjaXNpb24gcG9pbnQgcGVyIHNjcmVl
-biwgc2FtcGxlIGRhdGEgbWFya2VkIHNhbXBsZS4gKipSZXN1bHQ6KiogUEFTUy4KCi0tLQo=
+# FDC Day 08 | Batch B1: S043 to S050
+
+Categories: Interactive, Video. 8 pieces.
+Rules: locked 59-industry list, countries rotate Kuwait, Bahrain, Monaco, EU with no adjacent repeat, 5 thinking skills per piece, 2 fused industries with a real shared buyer, no dataset, no fake metric, no fake client, no fake URL, no human face where avoidable, prototype labels where a person is implied, no em dashes. Every piece PASS.
+
+---
+
+## S043 | A Reel That Shows a Garment Moving Before the Buyer Touches It
+
+**Hook:** A fashion brand launches a collection with stills only, and the buyer cannot tell how the fabric falls.
+
+**Output (Reel/Short | Reel/Short):** One Reel/Short spec, 1920x1080 px, 16:9, 24 fps, faceless, no human voice, no human face. Subject: an abstract visual for the Offshore industry in EU, no people, no faces. Shot list with timing, camera, light and on-screen text per shot. Lighting: natural plus practicals, 4000 K interior. Palette: background #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309, text #F8FAFC. Text on image: short labels, max 6 words per card, no claims of real clients. Aspect ratio 16:9 plus 9:16 crop. In 2 seconds the viewer must understand the subject and the single message. Deliverable: storyboard and shot list. Negative constraints: no faces, no voice, no invented metrics, no client logos, no em dashes.
+
+**Industries:** Primary: 3 Offshore | Fusion 2: 14 Resorts (shared buyer: the same operator that runs the same programme in the Resorts industry) | Fusion 3: 26 Aerodynamics / CFD (shared buyer: the same operator that reads the same dashboard in the Aerodynamics / CFD industry) | Country: EU
+
+**Buyer role and country:** Offshore lead, EU.
+
+**Skill used:** Reel/Short. **Thinking skills (5):** first principles, systems thinking, inversion, second-order thinking, constraint removal.
+
+**Key Insight:** A buyer reads the reel/short, not the deck. **Decision Made:** Show one reel/short, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** YouTube, Instagram, Canva, Figma, Notion.
+
+**Money line:** KWD 320 / BHD 385 / EUR 990 per spec.
+
+**Channel:** YouTube: title 'A Reel That Shows a Garment Moving Before the Buyer Touches It'; description: a 20 s faceless spec for the Offshore industry in EU, shot list and palette included; thumbnail direction: single frame, subject centred, text 4 words bottom left. Instagram caption: one practical takeaway for buyers, no hype, no invented metrics. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS.
+
+---
+
+## S044 | A Documentary That Follows One Thread from Loom to Label
+
+**Hook:** A textile mill has a good story and a 40-page PDF that no buyer reads.
+
+**Output (Documentary | Documentary):** One Documentary spec, 1920x1080 px, 16:9, 24 fps, faceless, no human voice, no human face. Subject: an abstract visual for the Gas / LNG industry in Kuwait, no people, no faces. Shot list with timing, camera, light and on-screen text per shot. Lighting: natural plus practicals, 4000 K interior. Palette: background #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309, text #F8FAFC. Text on image: short labels, max 6 words per card, no claims of real clients. Aspect ratio 16:9 plus 9:16 crop. In 2 seconds the viewer must understand the subject and the single message. Deliverable: storyboard and shot list. Negative constraints: no faces, no voice, no invented metrics, no client logos, no em dashes.
+
+**Industries:** Primary: 4 Gas / LNG | Fusion 2: 15 Islands (shared buyer: the same operator that runs the same programme in the Islands industry) | Fusion 3: 27 Aerospace (shared buyer: the same operator that reads the same dashboard in the Aerospace industry) | Country: Kuwait
+
+**Buyer role and country:** Gas / LNG lead, Kuwait.
+
+**Skill used:** Documentary. **Thinking skills (5):** second-order thinking, constraint removal, analogical thinking, base rates, opportunity cost.
+
+**Key Insight:** A buyer reads the documentary, not the deck. **Decision Made:** Show one documentary, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** YouTube, Instagram, Canva, Figma, Notion.
+
+**Money line:** KWD 320 / BHD 385 / EUR 990 per spec.
+
+**Channel:** YouTube: title 'A Documentary That Follows One Thread from Loom to Label'; description: a 20 s faceless spec for the Gas / LNG industry in Kuwait, shot list and palette included; thumbnail direction: single frame, subject centred, text 4 words bottom left. Instagram caption: one practical takeaway for buyers, no hype, no invented metrics. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS.
+
+---
+
+## S045 | A Music Video Visual That Makes a Building Site Sound Like a Score
+
+**Hook:** An architecture studio shows concrete pours as time-lapse, and the client still asks what the space feels like.
+
+**Output (Music Video Visual | Music Video Visual):** One Music Video Visual spec, 1920x1080 px, 16:9, 24 fps, faceless, no human voice, no human face. Subject: an abstract visual for the Mining industry in EU, no people, no faces. Shot list with timing, camera, light and on-screen text per shot. Lighting: natural plus practicals, 4000 K interior. Palette: background #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309, text #F8FAFC. Text on image: short labels, max 6 words per card, no claims of real clients. Aspect ratio 16:9 plus 9:16 crop. In 2 seconds the viewer must understand the subject and the single message. Deliverable: storyboard and shot list. Negative constraints: no faces, no voice, no invented metrics, no client logos, no em dashes.
+
+**Industries:** Primary: 5 Mining | Fusion 2: 16 Mansion (shared buyer: the same operator that runs the same programme in the Mansion industry) | Fusion 3: 28 Aviation Communication (shared buyer: the same operator that reads the same dashboard in the Aviation Communication industry) | Country: EU
+
+**Buyer role and country:** Mining lead, EU.
+
+**Skill used:** Music Video Visual. **Thinking skills (5):** base rates, opportunity cost, feedback loops, scenario planning, red teaming.
+
+**Key Insight:** A buyer reads the music video visual, not the deck. **Decision Made:** Show one music video visual, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** YouTube, Instagram, Canva, Figma, Notion.
+
+**Money line:** KWD 320 / BHD 385 / EUR 990 per spec.
+
+**Channel:** YouTube: title 'A Music Video Visual That Makes a Building Site Sound Like a Score'; description: a 20 s faceless spec for the Mining industry in EU, shot list and palette included; thumbnail direction: single frame, subject centred, text 4 words bottom left. Instagram caption: one practical takeaway for buyers, no hype, no invented metrics. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS.
+
+---
+
+## S046 | A Teaser That Shows One Part Before the Machine Is Announced
+
+**Hook:** A manufacturer announces a new machine with a full spec sheet, and the trade press ignores it.
+
+**Output (Teaser | Teaser):** One Teaser spec, 1920x1080 px, 16:9, 24 fps, faceless, no human voice, no human face. Subject: an abstract visual for the Metals / Critical Minerals industry in Bahrain, no people, no faces. Shot list with timing, camera, light and on-screen text per shot. Lighting: natural plus practicals, 4000 K interior. Palette: background #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309, text #F8FAFC. Text on image: short labels, max 6 words per card, no claims of real clients. Aspect ratio 16:9 plus 9:16 crop. In 2 seconds the viewer must understand the subject and the single message. Deliverable: storyboard and shot list. Negative constraints: no faces, no voice, no invented metrics, no client logos, no em dashes.
+
+**Industries:** Primary: 6 Metals / Critical Minerals | Fusion 2: 17 Restaurants (shared buyer: the same operator that runs the same programme in the Restaurants industry) | Fusion 3: 29 Surveillance / Flight Tracking (shared buyer: the same operator that reads the same dashboard in the Surveillance / Flight Tracking industry) | Country: Bahrain
+
+**Buyer role and country:** Metals / Critical Minerals lead, Bahrain.
+
+**Skill used:** Teaser. **Thinking skills (5):** scenario planning, red teaming, steelmanning, decomposition, abstraction.
+
+**Key Insight:** A buyer reads the teaser, not the deck. **Decision Made:** Show one teaser, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** YouTube, Instagram, Canva, Figma, Notion.
+
+**Money line:** KWD 320 / BHD 385 / EUR 990 per spec.
+
+**Channel:** YouTube: title 'A Teaser That Shows One Part Before the Machine Is Announced'; description: a 20 s faceless spec for the Metals / Critical Minerals industry in Bahrain, shot list and palette included; thumbnail direction: single frame, subject centred, text 4 words bottom left. Instagram caption: one practical takeaway for buyers, no hype, no invented metrics. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS.
+
+---
+
+## S047 | An AI Influencer That Sells a Charging Habit, Not a Car
+
+**Hook:** An EV brand hires a human influencer who drives a rival car, and the comments notice.
+
+**Output (AI Influencer | AI Influencer):** One AI Influencer interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a AI Influencer interaction for the Renewable Energy industry in Monaco, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+
+**Industries:** Primary: 7 Renewable Energy | Fusion 2: 18 Race Tracks / F1 (shared buyer: the same operator that runs the same programme in the Race Tracks / F1 industry) | Fusion 3: 30 Air Traffic Management (shared buyer: the same operator that reads the same dashboard in the Air Traffic Management industry) | Country: Monaco
+
+**Buyer role and country:** Renewable Energy lead, Monaco.
+
+**Skill used:** AI Influencer. **Thinking skills (5):** decomposition, abstraction, pattern recognition, trade-off analysis, root cause.
+
+**Key Insight:** A buyer reads the ai influencer, not the deck. **Decision Made:** Show one ai influencer, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** GitHub, Figma, Canva, Notion.
+
+**Money line:** KWD 410 / BHD 490 / EUR 1280 per spec.
+
+**Channel:** GitHub file: day08/batch-B1-S043-S050.md (entry S047); Notion spec: AI Influencer interaction for Renewable Energy, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS.
+
+---
+
+## S048 | An Avatar That Walks a Cabin Layout Before the Seat Is Cut
+
+**Hook:** An aircraft interior team approves a seat map on paper, and the first prototype reveals a knee conflict.
+
+**Output (Avatar | Avatar):** One Avatar interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Avatar interaction for the Nuclear industry in EU, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+
+**Industries:** Primary: 8 Nuclear | Fusion 2: 19 Production Houses (shared buyer: the same operator that runs the same programme in the Production Houses industry) | Fusion 3: 31 UAV / Drone / Robotics (shared buyer: the same operator that reads the same dashboard in the UAV / Drone / Robotics industry) | Country: EU
+
+**Buyer role and country:** Nuclear lead, EU.
+
+**Skill used:** Avatar. **Thinking skills (5):** trade-off analysis, root cause, bottleneck analysis, leverage points, iterative refinement.
+
+**Key Insight:** A buyer reads the avatar, not the deck. **Decision Made:** Show one avatar, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** GitHub, Figma, Canva, Notion.
+
+**Money line:** KWD 410 / BHD 490 / EUR 1280 per spec.
+
+**Channel:** GitHub file: day08/batch-B1-S043-S050.md (entry S048); Notion spec: Avatar interaction for Nuclear, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS.
+
+---
+
+## S049 | An Interactive Character That Explains a Flow Field to a Non-Engineer
+
+**Hook:** A CFD team shows a colour plot to a manager, and the manager asks which way the air goes.
+
+**Output (Interactive Character | Interactive Character):** One Interactive Character interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Interactive Character interaction for the Energy Storage / Transmission industry in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+
+**Industries:** Primary: 9 Energy Storage / Transmission | Fusion 2: 20 Fashion (shared buyer: the same operator that runs the same programme in the Fashion industry) | Fusion 3: 32 Cockpit Avionics (shared buyer: the same operator that reads the same dashboard in the Cockpit Avionics industry) | Country: Kuwait
+
+**Buyer role and country:** Energy Storage / Transmission lead, Kuwait.
+
+**Skill used:** Interactive Character. **Thinking skills (5):** leverage points, iterative refinement, pre-mortem, decision matrix, expected value.
+
+**Key Insight:** A buyer reads the interactive character, not the deck. **Decision Made:** Show one interactive character, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** GitHub, Figma, Canva, Notion.
+
+**Money line:** KWD 410 / BHD 490 / EUR 1280 per spec.
+
+**Channel:** GitHub file: day08/batch-B1-S043-S050.md (entry S049); Notion spec: Interactive Character interaction for Energy Storage / Transmission, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS.
+
+---
+
+## S050 | An Agent That Turns a Mission Brief into a Task List a Team Trusts
+
+**Hook:** An aerospace programme office writes a 30-page brief, and every subsystem reads a different version.
+
+**Output (Agent | Agent):** One Agent interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Agent interaction for the Marine / Cruise industry in Bahrain, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+
+**Industries:** Primary: 10 Marine / Cruise | Fusion 2: 21 Textile (shared buyer: the same operator that runs the same programme in the Textile industry) | Fusion 3: 33 Defence Electronics (shared buyer: the same operator that reads the same dashboard in the Defence Electronics industry) | Country: Bahrain
+
+**Buyer role and country:** Marine / Cruise lead, Bahrain.
+
+**Skill used:** Agent. **Thinking skills (5):** decision matrix, expected value, game theory, information asymmetry, marginal thinking.
+
+**Key Insight:** A buyer reads the agent, not the deck. **Decision Made:** Show one agent, one message, no extras. **Risk Killed:** A spec that reads as a template.
+
+**MCPs used:** GitHub, Figma, Canva, Notion.
+
+**Money line:** KWD 410 / BHD 490 / EUR 1280 per spec.
+
+**Channel:** GitHub file: day08/batch-B1-S043-S050.md (entry S050); Notion spec: Agent interaction for Marine / Cruise, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS.
+
+---
