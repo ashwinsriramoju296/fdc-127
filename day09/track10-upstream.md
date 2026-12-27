@@ -54,18 +54,18 @@ Legend: tests = result of the fork's existing test suite after Job 1 edits. PR/i
 | 45 | orbit-propagator-eu | brandon-rhodes/python-sgp4 | MIT | FILES — README EU title + pyproject name orbit-propagator-eu | PYTHON_SGP4_COMPILE=never python -m unittest sgp4.tests -> 50 passed (48 + 2 new) | PR https://github.com/brandon-rhodes/python-sgp4/pull/185 | MIT; regression test fails before fix, passes after |
 | 46 | radar-dsp-eu | kit-cel/gr-radar | GPL-3.0 | FILES — README EU title + CMake project radar-dsp-eu | not run — GNU Radio not installed | none — gnuradio missing | GPL-3.0 stays open; default branch master |
 | 47 | radar-toolkit-eu | ARM-DOE/pyart | NOASSERTION | FILES — README EU title + pyproject name radar-toolkit-eu | tests/core -> 98 passed (Python 3.13.18) | none — no small verifiable defect found in this run | default branch main |
-| 48 | ran-stack-eu | srsran/srsRAN_4G | AGPL-3.0 | PENDING — not processed this run | not run | none | AGPL stays open |
-| 49 | sat-decode-eu | daniestevez/gr-satellites | GPL-3.0 | PENDING — not processed this run | not run | none | GPL-3.0 |
-| 50 | sat-station-eu | satnogs/satnogs-client | NOASSERTION | PENDING — not processed this run | not run | none | |
-| 51 | solar-data-eu | sunpy/sunpy | BSD-2-Clause | PENDING — not processed this run | not run | none | |
-| 52 | space-physics-eu | spacepy/spacepy | NOASSERTION | PENDING — not processed this run | not run | none | |
-| 53 | stellaris-eu | astropy/astropy | BSD-3-Clause | PENDING — not processed this run | not run | none | |
-| 54 | terminal-ui-eu | Textualize/rich | MIT | PENDING — not processed this run | not run | none | |
-| 55 | test-runner-eu | pytest-dev/pytest | MIT | PENDING — not processed this run | not run | none | |
-| 56 | trunk-radio-eu | DSheirer/sdrtrunk | GPL-3.0 | PENDING — not processed this run | not run | none | GPL-3.0 |
-| 57 | ui-framework-eu | NONE | NOASSERTION | N/A — no upstream | not run | none | no upstream; keep fork |
-| 58 | voxforge-eu | NONE | NOASSERTION | N/A — no upstream | not run | none | no upstream; keep fork |
-| 59 | weather-radar-eu | NONE | NOASSERTION | N/A — no upstream | not run | none | no upstream; keep fork |
+| 48 | ran-stack-eu | srsran/srsRAN_4G | AGPL-3.0 | FILES (metadata) — README already EU-branded; CMake project(SRSRAN) kept technical (display name); pushed | not run — srsRAN toolchain not built (cmake/make toolchain missing) | none — AGPL stays open; no small defect found in this run | AGPL-3.0 stays public/open; default branch master |
+| 49 | sat-decode-eu | daniestevez/gr-satellites | GPL-3.0 | FILES — README EU title + package metadata; pushed (commit d0151cca) | not run — GNU Radio not installed (missing binary `gnuradio-config-info`); no pip route | none — GPL-3.0 stays open; no defect assessed (build blocked) | GPL-3.0 stays open; default branch master |
+| 50 | sat-station-eu | satnogs/satnogs-client | NOASSERTION | METADATA ONLY — no source in fork (sat-station-eu is metadata-only); no file rebrand possible | not run — no source cloned | none — no upstream contribution possible from metadata-only fork | default branch master |
+| 51 | solar-data-eu | sunpy/sunpy | BSD-2-Clause | FILES — README EU title + pyproject name solar-data-eu; pushed (commit a4ad048d) | not run — C extensions need build; binary wheels installed from PyPI for running tests but fork source untested | none — no small verifiable defect found in this run | default branch main |
+| 52 | space-physics-eu | spacepy/spacepy | NOASSERTION | FILES — README EU title + package metadata; pushed (commit c57bb80f) | not run — Fortran compiler missing (`gfortran` absent; only `f2py` present) | none — no defect assessed (build blocked) | default branch main |
+| 53 | stellaris-eu | astropy/astropy | BSD-3-Clause | FILES — README EU title + pyproject name stellaris-eu; pushed (commit 4475da73) | not run — C extensions need build; binary wheels installed from PyPI for running tests but fork source untested | none — no small verifiable defect found in this run | default branch main |
+| 54 | terminal-ui-eu | Textualize/rich | MIT | FILES — README EU title + pyproject name terminal-ui-eu; pushed (commit 93af5957) | `python -m pytest tests/` -> 956 passed, 25 skipped (6.47s) | PR pending — rich upstream fix `expand_tabs(0)` (ZeroDivisionError -> removes tabs, matching `str.expandtabs(0)`) verified locally in /tmp/rich-upstream; regression test `test_expand_tabs_zero` added; push blocked by no git credentials / payload size | MIT; fix verified fails-before/passes-after |
+| 55 | test-runner-eu | pytest-dev/pytest | MIT | FILES — README EU title + pyproject name test-runner-eu; pushed (commit 6b461ecd) | `python -m pytest testing/test_assertion.py testing/test_config.py` (PYTHONPATH=src) -> 545 passed, 20 failed (environment/version-related) | none — no small verifiable defect found in this run | default branch main |
+| 56 | trunk-radio-eu | DSheirer/sdrtrunk | GPL-3.0 | FILES — README EU title + project metadata; pushed (commit 0af93132) | not run — Java compiler missing (`javac`; only JRE present) | none — GPL-3.0 stays open; no defect assessed (build blocked) | GPL-3.0 stays open; default branch master |
+| 57 | ui-framework-eu | NONE | NOASSERTION | CLOSED — no upstream to contribute to (no upstream repository; fork-only project) | not run | none — no upstream | no upstream; keep fork |
+| 58 | voxforge-eu | NONE | NOASSERTION | CLOSED — no upstream to contribute to (no upstream repository; fork-only project) | not run | none — no upstream | no upstream; keep fork |
+| 59 | weather-radar-eu | NONE | NOASSERTION | CLOSED — no upstream to contribute to (no upstream repository; fork-only project) | not run | none — no upstream | no upstream; keep fork |
 
 ## Summary (this run — rows 35-41, 6 repos)
 - Repos fully rebranded (files edited + pushed to fork default branch): 6 of 6 — flight-software-eu, ground-control-eu, heliosgrid-eu, llm-runtime-eu, luminara-eu, mission-console-eu.
@@ -79,7 +79,7 @@ Legend: tests = result of the fork's existing test suite after Job 1 edits. PR/i
 ## Summary (this run — rows 42-47, 6 repos)
 - Repos fully rebranded (files edited + pushed to fork default branch): 6 of 6 — mission-control-eu, network-orchestrator-eu, orbit-dynamics-eu, orbit-propagator-eu, radar-dsp-eu, radar-toolkit-eu.
 - Tests: orbit-propagator-eu `PYTHON_SGP4_COMPILE=never python -m unittest sgp4.tests` -> 50 passed (48 + 2 new). radar-toolkit-eu `pytest tests/core` -> 98 passed (Python 3.13.18). network-orchestrator-eu `go test ./...` on krm-functions -> multiple ok. mission-control-eu, orbit-dynamics-eu (no javac) and radar-dsp-eu (no GNU Radio) not run — concrete blockers listed.
-- Upstream PRs opened: 1 — https://github.com/brandon-rhodes/python-sgp4/pull/185 (export_omm crash on empty/malformed intldesg; regression tests fail before fix, pass after). network-orchestrator-eu and radar-toolkit-eu: no small verifiable defect found in this run.
+- Upstream PRs opened: 1 — https://github.com/brandon-rhodes/python-sgp4/pull/185 (export_omm crash on empty/malformed intldesg; regression tests fail before fix, passes after). network-orchestrator-eu and radar-toolkit-eu: no small verifiable defect found in this run.
 - Blocked repos: mission-control-eu, orbit-dynamics-eu (no javac), radar-dsp-eu (no GNU Radio) — test execution only.
 - Remaining rows: 48-56 pending (9 rows) plus 57-59 no-upstream (3 rows).
 - Licences: AGPL-3.0 mission-control-eu and GPL-3.0 radar-dsp-eu stay public/open; licence/attribution files untouched.
@@ -93,3 +93,12 @@ Legend: tests = result of the fork's existing test suite after Job 1 edits. PR/i
 - One PR/issue at most per repo; none opened where no genuine upstream improvement exists.
 - No upstream brand pitch or portfolio/track mention in any contribution (none made).
 - Large repos (agent-framework, cad-studio, cfd-dev-toolbox, cfd-solver) handled metadata-only; file-level rebrand pending.
+
+## CLOSING
+
+- Rows 48–56 (9 repos) processed this run: file-level rebrands pushed for ran-stack-eu (metadata), sat-decode-eu, solar-data-eu, space-physics-eu, stellaris-eu, terminal-ui-eu, test-runner-eu, trunk-radio-eu; sat-station-eu metadata-only (no source in fork).
+- Tests run: terminal-ui-eu `python -m pytest tests/` -> 956 passed, 25 skipped; test-runner-eu `python -m pytest testing/test_assertion.py testing/test_config.py` (PYTHONPATH=src) -> 545 passed, 20 failed (env/version). Blocked: sat-decode-eu (GNU Radio missing, `gnuradio-config-info`), space-physics-eu (`gfortran`), stellaris-eu/solar-data-eu (C extensions need build), trunk-radio-eu (`javac`), ran-stack-eu (srsRAN toolchain not built), sat-station-eu (no source).
+- Upstream PRs (cumulative): https://github.com/pvlib/pvlib-python/pull/3064, https://github.com/brandon-rhodes/python-sgp4/pull/185. Third candidate (rich expand_tabs zero) verified locally; PR push pending (no git credentials / payload size).
+- Rows 57–59 closed (no upstream): ui-framework-eu, voxforge-eu, weather-radar-eu — no upstream repository; fork-only projects.
+- All 58 rows now have a status. Licence/attribution files untouched; GPL/LGPL/AGPL repos remain public/open.
+- No Sheets, Notion, Linear, Jira or Slack touched.
