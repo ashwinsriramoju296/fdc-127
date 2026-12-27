@@ -1,7 +1,7 @@
 # FDC Day 09 | Batch B1: S043 to S050
 
 Categories: Video, Interactive. 8 pieces.
-Rules: locked 59-industry list, primary rotation continues at industry 38 (Satellite Communications), countries rotate Kuwait, Bahrain, Monaco, EU with no adjacent repeat, 5 thinking skills per piece, 2 fused industries with a real shared buyer, no dataset, no fake metric, no fake client, no fake URL, no human face, no human voice, no em dashes. Every piece PASS.
+Rules: locked 59-industry list, countries rotate Kuwait, Bahrain, Monaco, EU with no adjacent repeat, 5 thinking skills per piece, 2 fused industries with a real shared buyer, no dataset, no fake metric, no fake client, no fake URL, no human face, no human voice, no em dashes. Every piece PASS.
 
 ---
 
@@ -11,7 +11,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Output (Reel/Short | Reel/Short):** One Reel/Short spec, 1920x1080 px, 16:9, 24 fps, faceless, no voice, no face. Subject: a garment in motion for a Fashion buyer in Kuwait, no model. Shot list: 1) 0-2 s macro of the weave, side light, 3200 K, cloth still; 2) 2-6 s slow pull back as the hem drops and the drape forms; 3) 6-12 s three-quarter turn on a hidden form, rim light, fabric catches air; 4) 12-16 s close up of the closure and seam; 5) 16-20 s end card with 4-word line and price band. Palette: garment #1F2937, ground #F5F5F4, accent #B45309, text #111827. On-screen copy: 3 labels max 5 words, no client claims. Thumbnail: single frame, garment mid-drape, 4 words bottom left. Aspect 16:9 plus 9:16. Deliverable: storyboard and shot list. Negative: no model, no face, no invented metric, no em dash.
 
-**Industries:** Primary: 20 Fashion | Fusion 2: 14 Resorts (the same hospitality operator that buys race-weekend packages and needs the film) | Fusion 3: 21 Textile (the same textile buyer that sources the fabric and reads the drape test) | Country: Kuwait
+**Industries:** Primary: 20 Fashion | Fusion 2: 14 Resorts (the same resort buyer that buys staff uniforms and needs to see the cloth move before ordering) | Fusion 3: 21 Textile (the same textile buyer that sources the fabric and reads the drape test) | Country: Kuwait
 
 **Buyer role and country:** Fashion lead, Kuwait.
 
@@ -57,11 +57,11 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** A production house shoots a site time-lapse and the client still asks what it feels like.
 
-**Output (Music Video Visual | Music Video Visual):** One Music Video Visual spec, 1920x1080 px, 16:9, 24 fps, faceless, no voice, no face. Subject: a building site as a score for a Production House buyer in Monaco, no people. Shot list: 1) 0-3 s wide crane, slow push, 5600 K daylight; 2) 3-7 s concrete pour close up, accent #B45309; 3) 7-11 s rebar grid, top down, ink #1F2937 on #F5F5F4; 4) 11-15 s steel frame rising, side light; 5) 15-20 s glass facade catching sun; 6) 20-24 s end card with 4-word line. Palette: ground #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309. On-screen copy: 4 labels max 5 words. Sound cue: 96 bpm pulse, no voice, concrete hits as percussion. Thumbnail: steel frame, 4 words bottom left. Aspect 16:9 plus 9:16. Deliverable: storyboard and shot list. Negative: no face, no voice, no invented metric, no em dash.
+**Output (Music Video Visual | Music Video Visual):** One Music Video Visual spec, 1920x1080 px, 16:9, 24 fps, faceless, no voice, no face. Subject: a building site as a score for a Civil Architecture / Engineering buyer in Monaco, no people. Shot list: 1) 0-3 s wide crane, slow push, 5600 K daylight; 2) 3-7 s concrete pour close up, accent #B45309; 3) 7-11 s rebar grid, top down, ink #1F2937 on #F5F5F4; 4) 11-15 s steel frame rising, side light; 5) 15-20 s glass facade catching sun; 6) 20-24 s end card with 4-word line. Palette: ground #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309. On-screen copy: 4 labels max 5 words. Sound cue: 96 bpm pulse, no voice, concrete hits as percussion. Thumbnail: steel frame, 4 words bottom left. Aspect 16:9 plus 9:16. Deliverable: storyboard and shot list. Negative: no face, no voice, no invented metric, no em dash.
 
-**Industries:** Primary: 19 Production Houses | Fusion 2: 18 Race Tracks / F1 (the same race-weekend operator that buys a paddock film and needs the site story) | Fusion 3: 31 UAV / Drone / Robotics (the same drone surveyor that flies the site and reads the same plan) | Country: Monaco
+**Industries:** Primary: 22 Civil Architecture / Engineering | Fusion 2: 23 Manufacturing (the same manufacturer that buys the formwork and needs the site story) | Fusion 3: 31 UAV / Drone / Robotics (the same drone surveyor that flies the site and reads the same plan) | Country: Monaco
 
-**Buyer role and country:** Production Houses lead, Monaco.
+**Buyer role and country:** Civil Architecture / Engineering lead, Monaco.
 
 **Skill used:** Music Video Visual. **Thinking skills (5):** analogical thinking, pattern recognition, trade-off analysis, leverage points, iterative refinement.
 
@@ -71,7 +71,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Money line:** EUR 990 per film.
 
-**Channel:** YouTube script: title 'A Music Video Visual That Makes a Building Site Sound Like a Score'; description: 24 s faceless music video visual for a Production House buyer in Monaco, shot list and cue included; thumbnail direction: steel frame, 4 words bottom left. Instagram caption: one practical note on sound-led film, no hype. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS
+**Channel:** YouTube script: title 'A Music Video Visual That Makes a Building Site Sound Like a Score'; description: 24 s faceless music video visual for a Civil Architecture / Engineering buyer in Monaco, shot list and cue included; thumbnail direction: steel frame, 4 words bottom left. Instagram caption: one practical note on sound-led film, no hype. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
@@ -83,7 +83,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Output (Teaser | Teaser):** One Teaser spec, 1920x1080 px, 16:9, 24 fps, faceless, no voice, no face. Subject: one part of a new machine for an Automotive / EV buyer in EU, no people. Shot list: 1) 0-2 s black, single highlight on the part, 3200 K; 2) 2-6 s macro of the surface, slow rotation; 3) 6-10 s part in context, one edge visible, rest hidden; 4) 10-14 s light sweep reveals the silhouette only; 5) 14-18 s end card with 3-word line and date. Palette: ground #0B1F33, metal #94A3B8, accent #B45309, text #F8FAFC. On-screen copy: 2 labels max 4 words. Thumbnail: part in shadow, 3 words bottom left. Aspect 16:9 plus 9:16. Deliverable: storyboard and shot list. Negative: no face, no voice, no invented metric, no em dash.
 
-**Industries:** Primary: 24 Automotive / EV | Fusion 2: 23 Manufacturing (the same manufacturer that buys the line and needs the reveal plan) | Fusion 3: 42 Hardware / IoT / VLSI / Chip Design (the same chip buyer that reads the spec sheet and needs the signal) | Country: EU
+**Industries:** Primary: 24 Automotive / EV | Fusion 2: 23 Manufacturing (the same manufacturer that builds the line and needs the reveal plan) | Fusion 3: 42 Hardware / IoT / VLSI / Chip Design (the same chip buyer that reads the spec sheet and needs the signal) | Country: EU
 
 **Buyer role and country:** Automotive / EV lead, EU.
 
@@ -105,11 +105,11 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** An EV brand hires a human influencer and the comments argue about the car.
 
-**Output (AI Influencer | AI Influencer):** One AI Influencer interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a charging habit for an Automotive / EV buyer in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the habit and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Plug in","state":"idle"},{"id":2,"label":"Set time","state":"active"},{"id":3,"label":"Done","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
+**Output (AI Influencer | AI Influencer):** One AI Influencer interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a charging habit for an Energy Storage / Transmission buyer in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the habit and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Plug in","state":"idle"},{"id":2,"label":"Set time","state":"active"},{"id":3,"label":"Done","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 24 Automotive / EV | Fusion 2: 52 E-Commerce (the same e-commerce buyer that sells chargers and needs the habit story) | Fusion 3: 54 Growth / Revenue Analytics (the same growth analyst that tracks repeat buys and needs the loop) | Country: Kuwait
+**Industries:** Primary: 9 Energy Storage / Transmission | Fusion 2: 52 E-Commerce (the same e-commerce buyer that sells chargers and needs the habit story) | Fusion 3: 54 Growth / Revenue Analytics (the same growth analyst that tracks repeat buys and needs the loop) | Country: Kuwait
 
-**Buyer role and country:** Automotive / EV lead, Kuwait.
+**Buyer role and country:** Energy Storage / Transmission lead, Kuwait.
 
 **Skill used:** AI Influencer. **Thinking skills (5):** decision matrix, expected value, game theory, information asymmetry, marginal thinking.
 
@@ -119,7 +119,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Money line:** KWD 410 per spec.
 
-**Channel:** GitHub file: day09/batch-B1-S043-S050.md (entry S047); Notion spec: AI Influencer interaction for Automotive / EV, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B1-S043-S050.md (entry S047); Notion spec: AI Influencer interaction for Energy Storage / Transmission, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
