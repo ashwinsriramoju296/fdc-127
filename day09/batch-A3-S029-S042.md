@@ -271,6 +271,8 @@ Rules: locked 59-industry list, primary rotation industries 24 to 37, countries 
 
 ## S041 | Motion Graphics for a Radiation Monitor
 
+**Hook:** A radiation monitor needs motion graphics, and the animation is a number ticking up.
+
 **Output (Motion Graphics | Motion Graphics):** A 30-second motion graphics piece, 16:9, faceless, no human voice. Structure: 0-5 s title card with 6-word title; 5-15 s scene 1, a 3-step animated diagram with 8-word labels; 15-25 s scene 2, a 4-bar animated chart with 6-word labels; 25-30 s end card with 8-word line and contact. Each element has colour, timing, and easing note. Audio: ambient bed at low level. No invented radiation data. Deliverable: spec and storyboard.
 
 **Industries:** Primary: 36 Cosmic Radiation | Fusion 2: 8 Nuclear (shared buyer: the same lab that runs the reactor) | Fusion 3: 30 Air Traffic Management (shared buyer: the same lab that serves the airport) | Country: Kuwait
