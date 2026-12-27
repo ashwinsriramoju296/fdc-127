@@ -5,25 +5,25 @@ Rules: locked 59-industry list, countries rotate Kuwait, Bahrain, Monaco, EU wit
 
 ---
 
-## S085 | A Composite That Shows the Shot Before the Set Is Built
+## S085 | A Trailer That Sells the Game Before the Demo Ships
 
-**Hook:** A VFX supervisor gets a plate and a deadline and no clear read on what the final frame must say.
+**Hook:** A studio shows a greybox level and the publisher asks what the game feels like.
 
-**Output (Compositing | Compositing):** One Compositing spec, 1920x1080 px, 16:9, 24 fps, faceless, no voice, no face. Subject: a composite shot for a VFX buyer in Kuwait, no people. Layer stack: 1) background plate, neutral grey #9CA3AF ground, soft focus; 2) mid-ground element, accent #B45309, hard edge; 3) foreground element, ink #1F2937, sharp; 4) light wrap and grain pass, 4% opacity; 5) end card with 4-word line. Palette: ground #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309. On-screen copy: 3 labels max 5 words, no client claims. Thumbnail: single frame, mid-ground element in focus, 4 words bottom left. Aspect 16:9 plus 9:16. Deliverable: layer stack, blend modes, and a before/after frame. Negative: no face, no voice, no invented metric, no em dash.
+**Output (Game Trailer | Game Trailer):** One Game Trailer spec, 1920x1080 px, 16:9, 24 fps, faceless, no voice, no face. Subject: a game trailer for a Game / Interactive buyer in Kuwait, no people. Shot list: 1) 0-3 s logo sting, black, accent #B45309; 2) 3-7 s establishing vista, wide lens, 5600 K daylight; 3) 7-11 s hero prop macro, ink #1F2937 on #F5F5F4; 4) 11-15 s gameplay loop, 4 s, top down; 5) 15-19 s mood close up, side light; 6) 19-24 s end card with 4-word line and release window. Palette: ground #F5F5F4, ink #1F2937, accent #0C4A6E, highlight #B45309. On-screen copy: 4 labels max 5 words, no client claims. Sound cue: 120 bpm pulse, no voice, one motif. Thumbnail: vista frame, 4 words bottom left. Aspect 16:9 plus 9:16. Deliverable: storyboard and shot list. Negative: no face, no voice, no invented metric, no em dash.
 
-**Industries:** Primary: 19 Production Houses | Fusion 2: 23 Manufacturing (the same manufacturer that builds the practical set and needs the comp read) | Fusion 3: 31 UAV / Drone / Robotics (the same drone surveyor that shoots the plate and needs the match) | Country: Kuwait
+**Industries:** Primary: 19 Production Houses | Fusion 2: 31 UAV / Drone / Robotics (the same drone buyer that shoots the plate and needs the cut) | Fusion 3: 43 Mobile / Edge AI (the same edge-AI buyer that tracks the frame and needs the read) | Country: Kuwait
 
-**Buyer role and country:** VFX lead, Kuwait.
+**Buyer role and country:** Game lead, Kuwait.
 
-**Skill used:** Compositing. **Thinking skills (5):** decomposition, abstraction, pattern recognition, trade-off analysis, root cause.
+**Skill used:** Game Trailer. **Thinking skills (5):** analogical thinking, pattern recognition, leverage points, iterative refinement, second-order thinking.
 
-**Key Insight:** A buyer judges a composite from one clear read, not from the layer count. **Decision Made:** Name the focal element in the first layer, then build around it. **Risk Killed:** A composite that hides the subject behind effects.
+**Key Insight:** A publisher buys the mood of one shot, not the feature list. **Decision Made:** Lead with the vista, then the gameplay loop. **Risk Killed:** A trailer that shows features and no world.
 
 **MCPs used:** YouTube, Instagram, Canva, Figma, Notion.
 
-**Money line:** KWD 420 per shot.
+**Money line:** KWD 980 per trailer.
 
-**Channel:** YouTube script: title 'A Composite That Shows the Shot Before the Set Is Built'; description: 24 fps compositing spec for a VFX buyer in Kuwait, layer stack and palette included; thumbnail direction: mid-ground element in focus, 4 words bottom left. Instagram caption: one practical note on focal reads, no hype. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS
+**Channel:** YouTube script: title 'A Trailer That Sells the Game Before the Demo Ships'; description: 24 s faceless game trailer for a Game / Interactive buyer in Kuwait, shot list and cue included; thumbnail direction: vista frame, 4 words bottom left. Instagram caption: one practical note on mood first, no hype. Video upload BLOCKED-TOOL: no video renderer available, script and thumbnail direction written. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
