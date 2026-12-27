@@ -7,184 +7,191 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 ## S051 | An NPC That Trains a Radio Phrase Without a Real Voice
 
-**Hook:** A Observability / Security buyer clicks through a spec, and the flow is unclear.
+**Hook:** A radio operator trains on a real voice and freezes on the live channel.
 
-**Output (NPC | NPC):** One NPC interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a NPC interaction for the Observability / Security industry in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (NPC | NPC):** One NPC interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a radio phrase for an Aviation Communication buyer in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the phrase and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Listen","state":"idle"},{"id":2,"label":"Repeat","state":"active"},{"id":3,"label":"Pass","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 46 Observability / Security | Fusion 2: 58 Water / Desalination (shared buyer: the same operator that runs the same programme in the Water / Desalination industry) | Fusion 3: 11 Yacht / Car-Yacht Dealing (shared buyer: the same operator that reads the same dashboard in the Yacht / Car-Yacht Dealing industry) | Country: Kuwait
+**Industries:** Primary: 28 Aviation Communication | Fusion 2: 30 Air Traffic Management (the same air-traffic trainee that buys the drill and needs the phrase) | Fusion 3: 33 Defence Electronics (the same defence trainer that reads the script and needs the voice) | Country: Kuwait
 
-**Buyer role and country:** Observability / Security lead, Kuwait.
+**Buyer role and country:** Aviation Communication lead, Kuwait.
 
 **Skill used:** NPC. **Thinking skills (5):** decomposition, abstraction, pattern recognition, trade-off analysis, root cause.
 
-**Key Insight:** A buyer reads the npc, not the deck. **Decision Made:** Show one npc, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A trainee learns a phrase faster from a neutral voice than from a person. **Decision Made:** Use a neutral synthetic voice and mark the stress on the screen. **Risk Killed:** An NPC that sounds like a person and adds accent bias.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** KWD 410 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S051); Notion spec: NPC interaction for Observability / Security, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S051); Notion spec: NPC interaction for Aviation Communication, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S052 | A Chatbot Visual That Shows a Track Before It Answers
 
-**Hook:** A Computer Vision buyer clicks through a spec, and the flow is unclear.
+**Hook:** A race buyer asks about a track and the chatbot answers with a wall of text.
 
-**Output (Chatbot Visual | Chatbot Visual):** One Chatbot Visual interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Chatbot Visual interaction for the Computer Vision industry in Bahrain, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (Chatbot Visual | Chatbot Visual):** One Chatbot Visual interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a track preview for a Race Tracks / F1 buyer in Bahrain, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the track and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Ask","state":"idle"},{"id":2,"label":"Map","state":"active"},{"id":3,"label":"Book","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 47 Computer Vision | Fusion 2: 59 Hydrology (shared buyer: the same operator that runs the same programme in the Hydrology industry) | Fusion 3: 12 Deep Sea (shared buyer: the same operator that reads the same dashboard in the Deep Sea industry) | Country: Bahrain
+**Industries:** Primary: 18 Race Tracks / F1 | Fusion 2: 13 Hotel (the same hospitality buyer that sells track days and needs the preview) | Fusion 3: 24 Automotive / EV (the same automotive buyer that buys the lap and needs the line) | Country: Bahrain
 
-**Buyer role and country:** Computer Vision lead, Bahrain.
+**Buyer role and country:** Race Tracks / F1 lead, Bahrain.
 
 **Skill used:** Chatbot Visual. **Thinking skills (5):** leverage points, iterative refinement, pre-mortem, decision matrix, expected value.
 
-**Key Insight:** A buyer reads the chatbot visual, not the deck. **Decision Made:** Show one chatbot visual, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A track buyer decides from the map, not from the reply. **Decision Made:** Show the track map before the first word of the answer. **Risk Killed:** A chatbot that answers and then shows the map.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** BHD 490 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S052); Notion spec: Chatbot Visual interaction for Computer Vision, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S052); Notion spec: Chatbot Visual interaction for Race Tracks / F1, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S053 | An Interactive Website That Lets a Buyer Test a Layout
 
-**Hook:** A GenAI buyer clicks through a spec, and the flow is unclear.
+**Hook:** A civil buyer signs off a layout on paper and finds the door too narrow on site.
 
-**Output (Interactive Website | Interactive Website):** One Interactive Website interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Interactive Website interaction for the GenAI industry in Monaco, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (Interactive Website | Interactive Website):** One Interactive Website interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a layout test for a Civil Architecture / Engineering buyer in Monaco, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the layout and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Plan","state":"idle"},{"id":2,"label":"Walk","state":"active"},{"id":3,"label":"Fit","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 48 GenAI | Fusion 2: 1 Oil (shared buyer: the same operator that runs the same programme in the Oil industry) | Fusion 3: 13 Hotel (shared buyer: the same operator that reads the same dashboard in the Hotel industry) | Country: Monaco
+**Industries:** Primary: 22 Civil Architecture / Engineering | Fusion 2: 13 Hotel (the same hotel buyer that buys the fit-out and needs the layout test) | Fusion 3: 16 Mansion (the same mansion buyer that buys the plan and needs the walk) | Country: Monaco
 
-**Buyer role and country:** GenAI lead, Monaco.
+**Buyer role and country:** Civil Architecture / Engineering lead, Monaco.
 
 **Skill used:** Interactive Website. **Thinking skills (5):** second-order thinking, constraint removal, analogical thinking, base rates, opportunity cost.
 
-**Key Insight:** A buyer reads the interactive website, not the deck. **Decision Made:** Show one interactive website, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A layout is trusted only after the buyer has walked it. **Decision Made:** Let the buyer move walls and watch the door width update. **Risk Killed:** A website that shows a plan but no walk-through.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** EUR 1280 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S053); Notion spec: Interactive Website interaction for GenAI, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S053); Notion spec: Interactive Website interaction for Civil Architecture / Engineering, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S054 | An Interactive Story That Branches on One Choice
 
-**Hook:** A ML Engineering buyer clicks through a spec, and the flow is unclear.
+**Hook:** An EdTech story has 12 branches and the learner forgets why they chose.
 
-**Output (Interactive Story | Interactive Story):** One Interactive Story interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Interactive Story interaction for the ML Engineering industry in EU, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (Interactive Story | Interactive Story):** One Interactive Story interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a one-choice branch for a Transmedia / EdTech buyer in EU, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the choice and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Choice","state":"idle"},{"id":2,"label":"Path A","state":"active"},{"id":3,"label":"Path B","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 49 ML Engineering | Fusion 2: 2 Petrol (shared buyer: the same operator that runs the same programme in the Petrol industry) | Fusion 3: 14 Resorts (shared buyer: the same operator that reads the same dashboard in the Resorts industry) | Country: EU
+**Industries:** Primary: 53 Transmedia / EdTech | Fusion 2: 54 Growth / Revenue Analytics (the same growth buyer that buys the funnel and needs the branch) | Fusion 3: 17 Restaurants (the same restaurant buyer that buys the menu story and needs the choice) | Country: EU
 
-**Buyer role and country:** ML Engineering lead, EU.
+**Buyer role and country:** Transmedia / EdTech lead, EU.
 
 **Skill used:** Interactive Story. **Thinking skills (5):** trade-off analysis, root cause, bottleneck analysis, leverage points, iterative refinement.
 
-**Key Insight:** A buyer reads the interactive story, not the deck. **Decision Made:** Show one interactive story, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A learner remembers one choice, not twelve branches. **Decision Made:** Branch on one choice and show the consequence on the next screen. **Risk Killed:** A story with twelve branches and no memory of the choice.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** EUR 1280 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S054); Notion spec: Interactive Story interaction for ML Engineering, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S054); Notion spec: Interactive Story interaction for Transmedia / EdTech, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S055 | An AR Filter That Places a Product in a Room
 
-**Hook:** A AI Safety buyer clicks through a spec, and the flow is unclear.
+**Hook:** An e-commerce buyer returns a product because it looked wrong in their room.
 
-**Output (AR Filter | AR Filter):** One AR Filter interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a AR Filter interaction for the AI Safety industry in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (AR Filter | AR Filter):** One AR Filter interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a product in a room for an E-Commerce buyer in Kuwait, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the placement and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Scan","state":"idle"},{"id":2,"label":"Place","state":"active"},{"id":3,"label":"Size","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 50 AI Safety | Fusion 2: 3 Offshore (shared buyer: the same operator that runs the same programme in the Offshore industry) | Fusion 3: 15 Islands (shared buyer: the same operator that reads the same dashboard in the Islands industry) | Country: Kuwait
+**Industries:** Primary: 52 E-Commerce | Fusion 2: 20 Fashion (the same fashion buyer that sells the product and needs the room test) | Fusion 3: 15 Islands (the same island resort that sells the room and needs the product view) | Country: Kuwait
 
-**Buyer role and country:** AI Safety lead, Kuwait.
+**Buyer role and country:** E-Commerce lead, Kuwait.
 
 **Skill used:** AR Filter. **Thinking skills (5):** antifragility, simplicial thinking, time horizon, first principles, systems thinking.
 
-**Key Insight:** A buyer reads the ar filter, not the deck. **Decision Made:** Show one ar filter, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A buyer trusts a product after seeing it in their own room. **Decision Made:** Let the buyer scan the room and drop the product at real scale. **Risk Killed:** A filter that places the product but at the wrong scale.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** KWD 410 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S055); Notion spec: AR Filter interaction for AI Safety, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S055); Notion spec: AR Filter interaction for E-Commerce, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S056 | A VR Concept That Previews a Space Before It Is Built
 
-**Hook:** A B2B Micro-SaaS buyer clicks through a spec, and the flow is unclear.
+**Hook:** A spatial twin is approved on a screen and the client still asks how it feels.
 
-**Output (VR Concept | VR Concept):** One VR Concept interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a VR Concept interaction for the B2B Micro-SaaS industry in Bahrain, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (VR Concept | VR Concept):** One VR Concept interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a space preview for a Spatial Digital Twins buyer in Bahrain, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the space and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Enter","state":"idle"},{"id":2,"label":"Look","state":"active"},{"id":3,"label":"Decide","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 51 B2B Micro-SaaS | Fusion 2: 4 Gas / LNG (shared buyer: the same operator that runs the same programme in the Gas / LNG industry) | Fusion 3: 16 Mansion (shared buyer: the same operator that reads the same dashboard in the Mansion industry) | Country: Bahrain
+**Industries:** Primary: 44 Spatial Digital Twins | Fusion 2: 13 Hotel (the same hotel buyer that buys the build and needs the preview) | Fusion 3: 16 Mansion (the same mansion buyer that buys the plan and needs the walk) | Country: Bahrain
 
-**Buyer role and country:** B2B Micro-SaaS lead, Bahrain.
+**Buyer role and country:** Spatial Digital Twins lead, Bahrain.
 
 **Skill used:** VR Concept. **Thinking skills (5):** first principles, systems thinking, inversion, second-order thinking, constraint removal.
 
-**Key Insight:** A buyer reads the vr concept, not the deck. **Decision Made:** Show one vr concept, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A client signs off a space after standing in it, not after seeing a plan. **Decision Made:** Let the client walk the room at 1:1 scale before any build. **Risk Killed:** A VR preview that shows the room but not the light.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** BHD 490 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S056); Notion spec: VR Concept interaction for B2B Micro-SaaS, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S056); Notion spec: VR Concept interaction for Spatial Digital Twins, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S057 | An Interactive Prototype That Tests a Flow in Two Seconds
 
-**Hook:** A E-Commerce buyer clicks through a spec, and the flow is unclear.
+**Hook:** A SaaS buyer ships a flow and learns it fails only after launch.
 
-**Output (Interactive Prototype | Interactive Prototype):** One Interactive Prototype interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Interactive Prototype interaction for the E-Commerce industry in Monaco, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (Interactive Prototype | Interactive Prototype):** One Interactive Prototype interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: a flow test for a B2B Micro-SaaS buyer in Monaco, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Step 1","state":"idle"},{"id":2,"label":"Step 2","state":"active"},{"id":3,"label":"Done","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 52 E-Commerce | Fusion 2: 5 Mining (shared buyer: the same operator that runs the same programme in the Mining industry) | Fusion 3: 17 Restaurants (shared buyer: the same operator that reads the same dashboard in the Restaurants industry) | Country: Monaco
+**Industries:** Primary: 51 B2B Micro-SaaS | Fusion 2: 52 E-Commerce (the same e-commerce buyer that buys the checkout and needs the test) | Fusion 3: 54 Growth / Revenue Analytics (the same growth buyer that buys the funnel and needs the metric) | Country: Monaco
 
-**Buyer role and country:** E-Commerce lead, Monaco.
+**Buyer role and country:** B2B Micro-SaaS lead, Monaco.
 
 **Skill used:** Interactive Prototype. **Thinking skills (5):** base rates, opportunity cost, feedback loops, scenario planning, red teaming.
 
-**Key Insight:** A buyer reads the interactive prototype, not the deck. **Decision Made:** Show one interactive prototype, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A flow is trusted only after a stranger has used it in two seconds. **Decision Made:** Time the first tap and fail the test if it takes over two seconds. **Risk Killed:** A prototype that looks right but is never timed.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** EUR 1280 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S057); Notion spec: Interactive Prototype interaction for E-Commerce, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S057); Notion spec: Interactive Prototype interaction for B2B Micro-SaaS, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
 ---
+
 ## S058 | A Gamified Screen That Teaches One Rule
 
-**Hook:** A Transmedia / EdTech buyer clicks through a spec, and the flow is unclear.
+**Hook:** A safety lesson has 20 rules and the learner recalls none.
 
-**Output (Gamified | Gamified):** One Gamified interaction spec, 1920x1080 px, 16:9, faceless, no human voice, no human face. Subject: a Gamified interaction for the Transmedia / EdTech industry in EU, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect ratio 16:9 plus 1:1. In 2 seconds the viewer must understand the flow and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Start","state":"idle"},{"id":2,"label":"Choose","state":"active"},{"id":3,"label":"Confirm","state":"complete"}]}. Negative constraints: no faces, no real data, no invented metrics, no em dashes.
+**Output (Gamified | Gamified):** One Gamified interaction spec, 1920x1080 px, 16:9, faceless, no voice, no face. Subject: one rule for a Growth / Revenue Analytics buyer in EU, prototype labels only, no real user data. Deliverable: 6 screens at 1920x1080, one decision point per screen, palette #0F172A background, #F8FAFC text, #0C4A6E primary, #B45309 warning. Typography Inter 14 pt body, 20 pt headers. Interaction: tap to advance, 4 s animation of the core flow. States: idle, hover, active, complete, error; each state changes colour and label. Text on screen: labels max 4 words, sample data marked sample. Aspect 16:9 plus 1:1. In 2 seconds the viewer must understand the rule and the one decision point. Deliverable: screen spec and interaction notes. Working fragment: {"screens":[{"id":1,"label":"Rule","state":"idle"},{"id":2,"label":"Try","state":"active"},{"id":3,"label":"Pass","state":"complete"}]}. Negative: no faces, no real data, no invented metrics, no em dash.
 
-**Industries:** Primary: 53 Transmedia / EdTech | Fusion 2: 6 Metals / Critical Minerals (shared buyer: the same operator that runs the same programme in the Metals / Critical Minerals industry) | Fusion 3: 18 Race Tracks / F1 (shared buyer: the same operator that reads the same dashboard in the Race Tracks / F1 industry) | Country: EU
+**Industries:** Primary: 54 Growth / Revenue Analytics | Fusion 2: 53 Transmedia / EdTech (the same EdTech buyer that buys the lesson and needs the rule) | Fusion 3: 18 Race Tracks / F1 (the same race operator that buys the rule briefing and needs the drill) | Country: EU
 
-**Buyer role and country:** Transmedia / EdTech lead, EU.
+**Buyer role and country:** Growth / Revenue Analytics lead, EU.
 
 **Skill used:** Gamified. **Thinking skills (5):** decision matrix, expected value, game theory, information asymmetry, marginal thinking.
 
-**Key Insight:** A buyer reads the gamified, not the deck. **Decision Made:** Show one gamified, one message, no extras. **Risk Killed:** A spec that reads as a template.
+**Key Insight:** A learner keeps one rule when the screen punishes the wrong choice. **Decision Made:** Show the wrong choice fail and the right choice pass on the same screen. **Risk Killed:** A game that teaches twenty rules and none stick.
 
 **MCPs used:** GitHub, Figma, Canva, Notion.
 
 **Money line:** EUR 1280 per spec.
 
-**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S058); Notion spec: Gamified interaction for Transmedia / EdTech, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
+**Channel:** GitHub file: day09/batch-B2-S051-S058.md (entry S058); Notion spec: Gamified interaction for Growth / Revenue Analytics, 6 screens, one decision point per screen, sample data marked sample. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
