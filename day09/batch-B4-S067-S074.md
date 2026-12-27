@@ -175,6 +175,8 @@ Rules: locked 59-industry list, countries rotate Kuwait, Bahrain, Monaco, EU wit
 
 ## S074 | A Song With No Singer Shown
 
+**Hook:** A brand song has a singer and the brand cannot clear the voice.
+
 **Output (Song | Song):** One Song sound spec, 60 s, no voice, no singer, no face. Subject: a brand song for a Production House buyer in EU, instrumental bed only. Timecodes: 0-8 s intro, melody on pad; 8-24 s verse, pulse and bass; 24-40 s chorus, full bed and lead line; 40-52 s bridge, drop to pad; 52-60 s outro, fade. Layers: L1 synth pad low, L2 pulse bass, L3 soft percussion, L4 lead synth, no vocals. Mix notes: pad -12 dB, bass -9 dB, percussion -6 dB, lead -8 dB, master -3 dB, no voice compression. Tempo 108 bpm, key G major. Palette for any graphic: ground #0B1F33, text #F8FAFC, waveform #0C4A6E, accent #B45309. Text on screen if used: 5-word title card only. Aspect 16:9 for any visual. In 2 seconds the viewer must read the mood and the brand. Deliverable: sound design note and cue list. Negative: no voice, no singer, no invented client, no em dash.
 
 **Industries:** Primary: 19 Production Houses | Fusion 2: 20 Fashion (the same fashion buyer that buys the show track and needs the cue) | Fusion 3: 32 Cockpit Avionics (the same cockpit avionics buyer that buys the warning and needs the cue) | Country: EU
