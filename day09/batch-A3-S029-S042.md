@@ -31,7 +31,7 @@ Rules: locked 59-industry list, primary rotation industries 24 to 37, countries 
 
 **Hook:** An aircraft hangar needs a concept image, and the render is a photo of an empty shed.
 
-**Output (Environment | Environment):** An environment concept, 1920x1080 px, 16:9, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: one hero view placeholder marked pending; 3 supporting views; 4 lighting notes; 2 scale references; a 40-word brief. No invented capacity or client. Deliverable: brief and reference board. Art pending client 3D artist.
+**Output (Environment | Environment):** An environment concept, 1920x1080 px, 16:9, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: one hero view slot marked pending; 3 supporting views; 4 lighting notes; 2 scale references; a 40-word brief. No invented capacity or client. Deliverable: brief and reference board. Art pending client 3D artist.
 
 **Industries:** Primary: 25 Aircraft Design / CAD | Fusion 2: 26 Aerodynamics / CFD (shared buyer: the same hangar that runs the tunnel) | Fusion 3: 27 Aerospace (shared buyer: the same hangar that builds the airframe) | Country: Bahrain
 
@@ -75,7 +75,7 @@ Rules: locked 59-industry list, primary rotation industries 24 to 37, countries 
 
 **Hook:** An aerospace supplier ships a part in a plain box, and the buyer cannot tell what is inside.
 
-**Output (Packaging | Packaging):** A packaging spec, A4, 10 pt, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: box dimensions 4 lines; 3 label panels with 8-word text each; 2 handling icons with 4-word labels; 4 material notes; a 30-word plain note; one barcode placeholder marked pending. No invented part number or certification. Deliverable: editable spec and dieline. Pending: part photos from the client.
+**Output (Packaging | Packaging):** A packaging spec, A4, 10 pt, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: box dimensions 4 lines; 3 label panels with 8-word text each; 2 handling icons with 4-word labels; 4 material notes; a 30-word plain note; one barcode slot marked pending. No invented part number or certification. Deliverable: editable spec and dieline. Pending: part photos from the client.
 
 **Industries:** Primary: 27 Aerospace | Fusion 2: 32 Cockpit Avionics (shared buyer: the same supplier that builds the avionics) | Fusion 3: 33 Defence Electronics (shared buyer: the same supplier that builds the defence boards) | Country: EU
 
@@ -270,8 +270,6 @@ Rules: locked 59-industry list, primary rotation industries 24 to 37, countries 
 ---
 
 ## S041 | Motion Graphics for a Radiation Monitor
-
-**Hook:** A radiation monitor needs motion graphics, and the animation is a number ticking up.
 
 **Output (Motion Graphics | Motion Graphics):** A 30-second motion graphics piece, 16:9, faceless, no human voice. Structure: 0-5 s title card with 6-word title; 5-15 s scene 1, a 3-step animated diagram with 8-word labels; 15-25 s scene 2, a 4-bar animated chart with 6-word labels; 25-30 s end card with 8-word line and contact. Each element has colour, timing, and easing note. Audio: ambient bed at low level. No invented radiation data. Deliverable: spec and storyboard.
 
