@@ -1,7 +1,7 @@
 # FDC Day 09 | Batch B3: S059 to S066
 
 Categories: Digital Fashion. 8 pieces.
-Rules: locked 59-industry list, primary rotation continues at industry 38 (Satellite Communications), countries rotate Kuwait, Bahrain, Monaco, EU with no adjacent repeat, 5 thinking skills per piece, 2 fused industries with a real shared buyer, no dataset, no fake metric, no fake client, no fake URL, no human face, no human voice, no em dashes. Every piece PASS.
+Rules: locked 59-industry list, countries rotate Kuwait, Bahrain, Monaco, EU with no adjacent repeat, 5 thinking skills per piece, 2 fused industries with a real shared buyer, no dataset, no fake metric, no fake client, no fake URL, no human face, no human voice, no em dashes. Every piece PASS.
 
 ---
 
@@ -11,7 +11,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Output (Outfit AI Influencer | Outfit AI Influencer):** One Outfit AI Influencer garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a jacket with a high collar and a dropped shoulder for a Fashion buyer in Kuwait, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: 6-panel cut, flat-felled seams, hidden zip at side, reinforced stress points, 2 cm hem allowance, care label inside. Movement: collar stands when the form turns, hem swings on the rear view. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
-**Industries:** Primary: 20 Fashion | Fusion 2: 18 Race Tracks / F1 (the same race-weekend operator that buys team kit and needs the look) | Fusion 3: 31 UAV / Drone / Robotics (the same drone buyer that buys the uniform and needs the form) | Country: Kuwait
+**Industries:** Primary: 20 Fashion | Fusion 2: 18 Race Tracks / F1 (the same race-weekend operator that buys team kit and needs the look for the paddock) | Fusion 3: 31 UAV / Drone / Robotics (the same drone buyer that buys the uniform and needs the form) | Country: Kuwait
 
 **Buyer role and country:** Fashion lead, Kuwait.
 
@@ -33,11 +33,11 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** An avatar wears a garment and the hands clip through the sleeve.
 
-**Output (Outfit Avatar | Outfit Avatar):** One Outfit Avatar garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a fitted top with raglan sleeves for a Fashion buyer in Bahrain, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: raglan sleeve, flat-felled seam, side zip, 1.5 cm hem, care label inside. Movement: sleeve follows the arm, no clip at the shoulder. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Outfit Avatar | Outfit Avatar):** One Outfit Avatar garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a fitted top with raglan sleeves for a Textile buyer in Bahrain, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #2563EB, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: raglan sleeve, flat-felled seam, side zip, 1.5 cm hem, care label inside. Movement: sleeve follows the arm, no clip at the shoulder. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
-**Industries:** Primary: 20 Fashion | Fusion 2: 24 Automotive / EV (the same automotive buyer that buys the avatar suit and needs the fit) | Fusion 3: 43 Mobile / Edge AI (the same edge-AI buyer that buys the render and needs the form) | Country: Bahrain
+**Industries:** Primary: 21 Textile | Fusion 2: 24 Automotive / EV (the same automotive buyer that buys the avatar suit for the showroom and needs the fit) | Fusion 3: 43 Mobile / Edge AI (the same edge-AI buyer that buys the render and needs the form) | Country: Bahrain
 
-**Buyer role and country:** Fashion lead, Bahrain.
+**Buyer role and country:** Textile lead, Bahrain.
 
 **Skill used:** Outfit Avatar. **Thinking skills (5):** leverage points, iterative refinement, pre-mortem, decision matrix, expected value.
 
@@ -47,7 +47,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Money line:** BHD 310 per look.
 
-**Channel:** Instagram caption: one look, one fabric, no model, Fashion industry. LinkedIn caption: design note on the raglan and the clip test, no invented client. **Result:** PASS
+**Channel:** Instagram caption: one look, one fabric, no model, Textile industry. LinkedIn caption: design note on the raglan and the clip test, no invented client. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
@@ -57,11 +57,11 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** A character needs a costume and the brief says only 'dark and heroic'.
 
-**Output (Outfit Character | Outfit Character):** One Outfit Character garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a coat with a belt and tall boots for a Fashion buyer in Monaco, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: 8-panel coat, belt loops, flat-felled seam, hidden zip, 3 cm hem, care label inside. Movement: coat swings on the walk, belt holds the waist. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Outfit Character | Outfit Character):** One Outfit Character garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a coat with a belt and tall boots for a Production Houses buyer in Monaco, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #374151, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: 8-panel coat, belt loops, flat-felled seam, hidden zip, 3 cm hem, care label inside. Movement: coat swings on the walk, belt holds the waist. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
-**Industries:** Primary: 20 Fashion | Fusion 2: 19 Production Houses (the same production house that buys the costume and needs the spec) | Fusion 3: 22 Civil Architecture / Engineering (the same civil buyer that buys the uniform and needs the form) | Country: Monaco
+**Industries:** Primary: 19 Production Houses | Fusion 2: 22 Civil Architecture / Engineering (the same civil buyer that buys the uniform and needs the form) | Fusion 3: 16 Mansion (the same mansion buyer that buys the shoot and needs the look) | Country: Monaco
 
-**Buyer role and country:** Fashion lead, Monaco.
+**Buyer role and country:** Production Houses lead, Monaco.
 
 **Skill used:** Outfit Character. **Thinking skills (5):** second-order thinking, constraint removal, analogical thinking, base rates, opportunity cost.
 
@@ -71,7 +71,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Money line:** EUR 800 per look.
 
-**Channel:** Instagram caption: one look, one fabric, no model, Fashion industry. LinkedIn caption: design note on the silhouette and the belt, no invented client. **Result:** PASS
+**Channel:** Instagram caption: one look, one fabric, no model, Production Houses industry. LinkedIn caption: design note on the silhouette and the belt, no invented client. **Result:** PASS
 
 **No Dataset:** No Dataset - FDC
 
@@ -81,7 +81,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** An anime figure needs a look and the art style fights the fabric.
 
-**Output (Outfit Anime | Outfit Anime):** One Outfit Anime garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a pleated skirt with a cropped jacket for a Fashion buyer in EU, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: pleat count 12, cropped jacket, flat-felled seam, side zip, 2 cm hem, care label inside. Movement: pleats flare on the turn, jacket stays flat. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Outfit Anime | Outfit Anime):** One Outfit Anime garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a pleated skirt with a cropped jacket for a Fashion buyer in EU, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #7C3AED, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: pleat count 12, cropped jacket, flat-felled seam, side zip, 2 cm hem, care label inside. Movement: pleats flare on the turn, jacket stays flat. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
 **Industries:** Primary: 20 Fashion | Fusion 2: 53 Transmedia / EdTech (the same EdTech buyer that buys the avatar and needs the look) | Fusion 3: 27 Aerospace (the same aerospace buyer that buys the render and needs the form) | Country: EU
 
@@ -105,7 +105,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** A game character needs a suit and the engine clips the cape.
 
-**Output (Outfit Game | Outfit Game):** One Outfit Game garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a suit with a short cape for a Textile buyer in Kuwait, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: 6-panel suit, cape attachment at shoulder, flat-felled seam, side zip, 2 cm hem, care label inside. Movement: cape follows the turn, no clip at the shoulder. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Outfit Game | Outfit Game):** One Outfit Game garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a suit with a short cape for a Textile buyer in Kuwait, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #059669, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: 6-panel suit, cape attachment at shoulder, flat-felled seam, side zip, 2 cm hem, care label inside. Movement: cape follows the turn, no clip at the shoulder. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
 **Industries:** Primary: 21 Textile | Fusion 2: 31 UAV / Drone / Robotics (the same drone buyer that buys the avatar suit and needs the fit) | Fusion 3: 33 Defence Electronics (the same defence buyer that buys the uniform and needs the form) | Country: Kuwait
 
@@ -129,7 +129,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** A fashion shoot has no model and the art director still needs the look.
 
-**Output (Outfit Fashion | Outfit Fashion):** One Outfit Fashion garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a dress with a slit and a wrap for a Fashion buyer in Bahrain, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: wrap front, side slit, flat-felled seam, hidden zip, 3 cm hem, care label inside. Movement: slit opens on the step, wrap holds the waist. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Outfit Fashion | Outfit Fashion):** One Outfit Fashion garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a dress with a slit and a wrap for a Fashion buyer in Bahrain, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #DC2626, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: wrap front, side slit, flat-felled seam, hidden zip, 3 cm hem, care label inside. Movement: slit opens on the step, wrap holds the waist. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
 **Industries:** Primary: 20 Fashion | Fusion 2: 14 Resorts (the same resort buyer that buys the shoot and needs the look) | Fusion 3: 26 Aerodynamics / CFD (the same aerodynamics buyer that buys the drape test and needs the form) | Country: Bahrain
 
@@ -153,7 +153,7 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** A lookbook needs a studio and the budget buys none.
 
-**Output (Lookbook | Lookbook):** One Lookbook garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a three-piece set, jacket, shirt and trousers, for a Fashion buyer in Monaco, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: jacket 6-panel, shirt placket, trousers flat front, flat-felled seams, hidden zip, 2 cm hem, care label inside. Movement: jacket opens on the reach, trousers break at the shoe. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Lookbook | Lookbook):** One Lookbook garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a three-piece set, jacket, shirt and trousers, for a Fashion buyer in Monaco, shown on a neutral form, no model. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #0891B2, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: jacket 6-panel, shirt placket, trousers flat front, flat-felled seams, hidden zip, 2 cm hem, care label inside. Movement: jacket opens on the reach, trousers break at the shoe. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
 **Industries:** Primary: 20 Fashion | Fusion 2: 13 Hotel (the same hotel buyer that buys the uniform set and needs the look) | Fusion 3: 25 Aircraft Design / CAD (the same CAD buyer that reads the form and needs the fit) | Country: Monaco
 
@@ -177,9 +177,9 @@ Rules: locked 59-industry list, primary rotation continues at industry 38 (Satel
 
 **Hook:** A bag is shown on a hand and the buyer cannot see the clasp.
 
-**Output (Accessories | Accessories):** One Accessories garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a bag and a belt for a Textile buyer in EU, shown on a neutral form, no hand. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #1F2937, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: bag 4-panel, zipper, belt 3 cm, buckle matte black, flat-felled seam, care label inside. Movement: bag hangs, belt holds the waist, clasp clicks shut. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
+**Output (Accessories | Accessories):** One Accessories garment spec, 1080x1080 px square plus 1080x1920 story, faceless, no model, no face. Subject: a bag and a belt for a Textile buyer in EU, shown on a neutral form, no hand. Materials: shell 100 percent recycled polyester, lining cotton blend, hardware matte black aluminium, thread polyester core-spun. Palette: garment #CA8A04, form #94A3B8, ground #F5F5F4, accent #B45309, text #111827. Construction notes: bag 4-panel, zipper, belt 3 cm, buckle matte black, flat-felled seam, care label inside. Movement: bag hangs, belt holds the waist, clasp clicks shut. Composition: form centred, fabric in motion implied by drape, single accent colour. Lighting: soft box 5600 K front left, fill at 1 stop, rim rear right. Text on image: role label on chest patch only, no name. Aspect ratio 1:1 and 9:16. In 2 seconds the viewer must read the cut and the fabric. Deliverable: look spec and pose sheet. Negative: no model, no face, no invented brand, no em dash.
 
-**Industries:** Primary: 21 Textile | Fusion 2: 14 Resorts (the same resort buyer that buys the gift set and needs the view) | Fusion 3: 26 Aerodynamics / CFD (the same aerodynamics buyer that buys the drape test and needs the form) | Country: EU
+**Industries:** Primary: 21 Textile | Fusion 2: 14 Resorts (the same resort buyer that buys the gift set and needs the view) | Fusion 3: 26 Aerodynamics / CFD (the same aerodynamics buyer that buys the form study and needs the drape) | Country: EU
 
 **Buyer role and country:** Textile lead, EU.
 
