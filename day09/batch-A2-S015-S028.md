@@ -97,7 +97,7 @@ Rules: locked 59-industry list, primary rotation industries 10 to 23, countries 
 
 **Hook:** A resort sells a water system, and the render looks like a pipe.
 
-**Output (Product Viz | Product Viz):** A product visualisation, 1920x1080 px, 16:9, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: hero render placeholder marked pending, 3 callout lines of 8 words each, 2 exploded views with 4 parts each, a 40-word plain note, a spec line with 5 fields. No invented performance data. Deliverable: editable source and PNG export. Pending: product photos and CAD files from the client.
+**Output (Product Viz | Product Viz):** A product visualisation, 1920x1080 px, 16:9, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: hero render slot marked pending, 3 callout lines of 8 words each, 2 exploded views with 4 parts each, a 40-word plain note, a spec line with 5 fields. No invented performance data. Deliverable: editable source and PNG export. Pending: product photos and CAD files from the client.
 
 **Industries:** Primary: 14 Resorts | Fusion 2: 15 Islands (shared buyer: the same resort that runs the island) | Fusion 3: 58 Water / Desalination (shared buyer: the same resort that treats its water) | Country: Kuwait
 
@@ -119,7 +119,7 @@ Rules: locked 59-industry list, primary rotation industries 10 to 23, countries 
 
 **Hook:** An island resort runs a staff magazine, and nobody reads past page 2.
 
-**Output (Brand Magazine | Brand Magazine):** A 12-page brand magazine, A4, 11 pt, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Sections: cover with 8-word title and date, no faces; 1 editorial 120 words; 2 one feature 200 words; 3 three short notes of 60 words each; 4 one photo page placeholder marked pending; 5 one quote block; 6 close 40 words. No invented staff or award. Deliverable: editable layout and PDF.
+**Output (Brand Magazine | Brand Magazine):** A 12-page brand magazine, A4, 11 pt, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Sections: cover with 8-word title and date, no faces; 1 editorial 120 words; 2 one feature 200 words; 3 three short notes of 60 words each; 4 one photo page slot marked pending; 5 one quote block; 6 close 40 words. No invented staff or award. Deliverable: editable layout and PDF.
 
 **Industries:** Primary: 15 Islands | Fusion 2: 14 Resorts (shared buyer: the same resort that runs the island) | Fusion 3: 17 Restaurants (shared buyer: the same resort that runs the kitchens) | Country: Bahrain
 
@@ -229,7 +229,7 @@ Rules: locked 59-industry list, primary rotation industries 10 to 23, countries 
 
 **Hook:** A fashion brand drops a new line, and the poster is a model in a studio.
 
-**Output (Poster | Poster):** A poster, 594x841 mm, A1, palette #1F2937 ink on #F5F5F4, accent #B45309. Layout: one hero object (the garment, no face), 8-word headline, 12-word subhead, 3 detail callouts, one price line, one date line, one QR placeholder marked pending. No human face, no human voice. Deliverable: editable source and PDF. Pending: product photos from the client.
+**Output (Poster | Poster):** A poster, 594x841 mm, A1, palette #1F2937 ink on #F5F5F4, accent #B45309. Layout: one hero object (the garment, no face), 8-word headline, 12-word subhead, 3 detail callouts, one price line, one date line, one QR slot marked pending. No human face, no human voice. Deliverable: editable source and PDF. Pending: product photos from the client.
 
 **Industries:** Primary: 20 Fashion | Fusion 2: 21 Textile (shared buyer: the same brand that sources the fabric) | Fusion 3: 54 Growth / Revenue Analytics (shared buyer: the same brand that reads the drop dashboard) | Country: Monaco
 
@@ -295,7 +295,7 @@ Rules: locked 59-industry list, primary rotation industries 10 to 23, countries 
 
 **Hook:** A factory line does not exist yet, and the concept art is a photo of a different plant.
 
-**Output (Concept Art | Concept Art):** A concept art board, 1920x1080 px, 16:9, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: one hero view placeholder marked pending, 3 supporting views, 4 material swatches, 2 lighting notes, a 40-word brief. No invented capacity or client. Deliverable: brief and reference board. Art pending client 3D artist.
+**Output (Concept Art | Concept Art):** A concept art board, 1920x1080 px, 16:9, palette #1F2937 ink on #F5F5F4, accent #0C4A6E. Layout: one hero view slot marked pending, 3 supporting views, 4 material swatches, 2 lighting notes, a 40-word brief. No invented capacity or client. Deliverable: brief and reference board. Art pending client 3D artist.
 
 **Industries:** Primary: 23 Manufacturing | Fusion 2: 42 Hardware / IoT / VLSI / Chip Design (shared buyer: the same factory that builds the boards) | Fusion 3: 24 Automotive / EV (shared buyer: the same factory that builds the housings) | Country: Bahrain
 
