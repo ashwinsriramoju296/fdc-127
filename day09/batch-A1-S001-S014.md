@@ -185,7 +185,7 @@ Rules: locked 59-industry list, primary rotation starts at industry 55 (Bioinfor
 
 **Hook:** An LNG magazine needs a 900-word piece on transfer safety, and the draft is three paragraphs of vendor quotes.
 
-**Output (Article | Article):** A 900-word article, 5 sections, 180 words each, 11 pt, palette #1F2937 ink on #F5F5F4. Sections: 1 the problem in one paragraph with no invented statistics; 2 how a transfer is planned; 3 the three checks a buyer runs; 4 what changes for the crew; 5 what to ask the vendor. Tone: plain, specific, no hype. Headline 10 words, subhead 16 words, byline placeholder, no invented names. Deliverable: editable document and PDF. No invented client or certification.
+**Output (Article | Article):** A 900-word article, 5 sections, 180 words each, 11 pt, palette #1F2937 ink on #F5F5F4. Sections: 1 the problem in one paragraph with no invented statistics; 2 how a transfer is planned; 3 the three checks a buyer runs; 4 what changes for the crew; 5 what to ask the vendor. Tone: plain, specific, no hype. Headline 10 words, subhead 16 words, byline slot, no invented names. Deliverable: editable document and PDF. No invented client or certification.
 
 **Industries:** Primary: 4 Gas / LNG | Fusion 2: 38 Satellite Communications (shared buyer: the same operator that monitors the jetty) | Fusion 3: 36 Cosmic Radiation (shared buyer: the same operator that tracks crew exposure) | Country: Kuwait
 
