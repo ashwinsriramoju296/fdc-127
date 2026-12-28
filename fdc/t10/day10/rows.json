@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "day": 10,
+  "track": "Fork Factory",
+  "tracker_rows": [1526, 1527, 1528, 1529, 1530, 1531],
+  "t10_sheet_rows": [19, 20, 21, 22, 23, 24],
+  "repos": [
+    {"eu": "aero-craft-eu", "orig": "peterdsharpe/AeroSandbox", "license": "MIT", "industry": "Aircraft Design / CAD", "branch": "main", "commit": "e80faf2c5cae068e4242ccb1ef4868b2b746330f", "upgrade": "eudeploy/isa_atmosphere.py + 7 tests pass; upstream geometry subset 3 passed"},
+    {"eu": "uav-link-eu", "orig": "dronekit/dronekit-python", "license": "Apache-2.0", "industry": "UAV / Drone / Robotics", "branch": "master", "commit": "df4bc91233ef3c66bf39c92f4be40d21127401de", "upgrade": "eudeploy/geofence_eu.py + 6 tests pass; upstream unit suite blocked: nose needs imp on Python 3.12"},
+    {"eu": "orbit-sight-eu", "orig": "skyfielders/python-skyfield", "license": "MIT", "industry": "Space / Mission Control", "branch": "master", "commit": "489b9760eefdd62ccf90c8ab9c60878fbd77ee9d", "upgrade": "eudeploy/pass_windows.py + 7 tests pass; assay skyfield.tests.test_api 17 passed"},
+    {"eu": "edge-onnx-eu", "orig": "onnx/onnx", "license": "Apache-2.0", "industry": "Mobile / Edge AI", "branch": "main", "commit": "2747c094be84645c315e46a0da2bb3151452811c", "upgrade": "eudeploy/quant_scale.py + 6 tests pass; repo C++ suite blocked: cmake and protoc missing"},
+    {"eu": "telecom-codec-eu", "orig": "P1sec/pycrate", "license": "LGPL-2.1", "industry": "5G / OpenRAN", "branch": "master", "commit": "4eccfca582bf7c375c6200eb1c254cf35d5b7a2a", "upgrade": "eudeploy/plmn_codec.py + 6 tests pass; repo test.py 75 passed, 1 failed, 8 errors"},
+    {"eu": "acars-parse-eu", "orig": "szpajder/libacars", "license": "MIT", "industry": "Aviation Communication", "branch": "master", "commit": "45f255d2feb2dd9e9cdec81787133a6603d3ef06", "upgrade": "eudeploy/euacars_crc.c/.h + 6 C tests pass with gcc; full CMake build blocked: cmake missing"}
+  ],
+  "blocked": [
+    {"id": "rich-expand-tabs-zero", "status": "BLOCKED-TOOL", "reason": "no git push credentials and GitHub tool inline payload cap (~3 KB) cannot replace rich/text.py"}
+  ]
+}
