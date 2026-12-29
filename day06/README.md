@@ -1,7 +1,7 @@
 # FDC Day 06
 
 Date in tracker: 2026-12-25
-Tracker row range: 789-947
+Tracker row range: 789-946
 
 ## Batches
 
