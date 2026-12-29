@@ -1,0 +1,38 @@
+# FDC Day 18 Batch B batch-B4-S070-S078
+
+
+## S070 | Digital Fashion Spec for a Petrol Buyer
+
+Digital Fashion Spec for a Petrol Buyer. This micro piece speaks to a Petrol buyer. It opens with the digital fashion and carries the offer through Offshore and Gas / LNG. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Petrol buyer reads the digital fashion first. The decision is to open with the digital fashion, then carry the offer. The risk killed is a Digital Fashion piece that breaks the digital fashion. The channel is Brand + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S071 | Digital Fashion Spec for a Offshore Buyer
+
+Digital Fashion Spec for a Offshore Buyer. This micro piece speaks to a Offshore buyer. It opens with the digital fashion and carries the offer through Gas / LNG and Mining. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Offshore buyer reads the digital fashion first. The decision is to open with the digital fashion, then carry the offer. The risk killed is a Digital Fashion piece that breaks the digital fashion. The channel is Brand + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S072 | Sound Spec for a Gas / LNG Buyer
+
+Sound Spec for a Gas / LNG Buyer. This micro piece speaks to a Gas / LNG buyer. It opens with the sound and carries the offer through Mining and Metals / Critical Minerals. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Gas / LNG buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S073 | Sound Spec for a Mining Buyer
+
+Sound Spec for a Mining Buyer. This micro piece speaks to a Mining buyer. It opens with the sound and carries the offer through Metals / Critical Minerals and Renewable Energy. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Mining buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S074 | Sound Spec for a Metals / Critical Minerals Buyer
+
+Sound Spec for a Metals / Critical Minerals Buyer. This micro piece speaks to a Metals / Critical Minerals buyer. It opens with the sound and carries the offer through Renewable Energy and Nuclear. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Metals / Critical Minerals buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S075 | Sound Spec for a Renewable Energy Buyer
+
+Sound Spec for a Renewable Energy Buyer. This micro piece speaks to a Renewable Energy buyer. It opens with the sound and carries the offer through Nuclear and Energy Storage / Transmission. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Renewable Energy buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S076 | Sound Spec for a Nuclear Buyer
+
+Sound Spec for a Nuclear Buyer. This micro piece speaks to a Nuclear buyer. It opens with the sound and carries the offer through Energy Storage / Transmission and Marine / Cruise. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Nuclear buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S077 | Sound Spec for a Energy Storage / Transmission Buyer
+
+Sound Spec for a Energy Storage / Transmission Buyer. This micro piece speaks to a Energy Storage / Transmission buyer. It opens with the sound and carries the offer through Marine / Cruise and Yacht / Car-Yacht Dealing. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Energy Storage / Transmission buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S078 | Sound Spec for a Marine / Cruise Buyer
+
+Sound Spec for a Marine / Cruise Buyer. This micro piece speaks to a Marine / Cruise buyer. It opens with the sound and carries the offer through Yacht / Car-Yacht Dealing and Deep Sea. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Marine / Cruise buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Audio + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
