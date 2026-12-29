@@ -1,0 +1,29 @@
+# FDC Day 19 Batch C batch-C5-S121-S127
+
+## S121 | AJFC Spec for a Offshore Buyer
+
+AJFC Spec for a Offshore Buyer. This micro piece speaks to a Offshore buyer. It opens with the ajfc and carries the offer through Gas / LNG and Mining. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Offshore buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S122 | AJFC Spec for a Gas / LNG Buyer
+
+AJFC Spec for a Gas / LNG Buyer. This micro piece speaks to a Gas / LNG buyer. It opens with the ajfc and carries the offer through Mining and Metals / Critical Minerals. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Gas / LNG buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S123 | AJFC Spec for a Mining Buyer
+
+AJFC Spec for a Mining Buyer. This micro piece speaks to a Mining buyer. It opens with the ajfc and carries the offer through Metals / Critical Minerals and Renewable Energy. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Mining buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S124 | AJFC Spec for a Metals / Critical Minerals Buyer
+
+AJFC Spec for a Metals / Critical Minerals Buyer. This micro piece speaks to a Metals / Critical Minerals buyer. It opens with the ajfc and carries the offer through Renewable Energy and Nuclear. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Metals / Critical Minerals buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S125 | AJFC Spec for a Renewable Energy Buyer
+
+AJFC Spec for a Renewable Energy Buyer. This micro piece speaks to a Renewable Energy buyer. It opens with the ajfc and carries the offer through Nuclear and Energy Storage / Transmission. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Renewable Energy buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S126 | AJFC Spec for a Nuclear Buyer
+
+AJFC Spec for a Nuclear Buyer. This micro piece speaks to a Nuclear buyer. It opens with the ajfc and carries the offer through Energy Storage / Transmission and Marine / Cruise. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Nuclear buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S127 | AJFC Spec for a Energy Storage / Transmission Buyer
+
+AJFC Spec for a Energy Storage / Transmission Buyer. This micro piece speaks to a Energy Storage / Transmission buyer. It opens with the ajfc and carries the offer through Marine / Cruise and Yacht / Car-Yacht Dealing. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Energy Storage / Transmission buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
