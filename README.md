@@ -25,15 +25,15 @@ Rules used across every piece: the locked 59-industry list (one industry per sub
 | Day | Tracker date | Row range | Folder README |
 |-----|--------------|-----------|---------------|
 | Day 01 | 2026-12-20 | 2-160 | [day01/README.md](day01/README.md) |
-| Day 02 | 2026-12-21 | 161-752 | [day02/README.md](day02/README.md) |
-| Day 03 | 2026-12-22 | 306-761 | [day03/README.md](day03/README.md) |
-| Day 04 | 2026-12-23 | 452-788 | [day04/README.md](day04/README.md) |
-| Day 05 | 2026-12-24 | 579-783 | [day05/README.md](day05/README.md) |
-| Day 06 | 2026-12-25 | 789-947 | [day06/README.md](day06/README.md) |
-| Day 07 | 2026-12-25 | 948-1104 | [day07/README.md](day07/README.md) |
-| Day 08 | 2026-12-26 | 1105-1263 | [day08/README.md](day08/README.md) |
-| Day 09 | 2026-12-27 | 1264-1420 | [day09/README.md](day09/README.md) |
-| Day 10 | 2026-12-28 | 1421-1711 | [day10/README.md](day10/README.md) |
+| Day 02 | 2026-12-21 | 161-305 | [day02/README.md](day02/README.md) |
+| Day 03 | 2026-12-22 | 306-451 | [day03/README.md](day03/README.md) |
+| Day 04 | 2026-12-23 | 452-578 | [day04/README.md](day04/README.md) |
+| Day 05 | 2026-12-24 | 579-788 | [day05/README.md](day05/README.md) |
+| Day 06 | 2026-12-25 | 789-946 | [day06/README.md](day06/README.md) |
+| Day 07 | 2026-12-25 | 947-1104 | [day07/README.md](day07/README.md) |
+| Day 08 | 2026-12-26 | 1105-1262 | [day08/README.md](day08/README.md) |
+| Day 09 | 2026-12-27 | 1263-1420 | [day09/README.md](day09/README.md) |
+| Day 10 | 2026-12-28 | 1421-1575 | [day10/README.md](day10/README.md) |
 | Day 11 | 2026-12-29 | 1576-1720 | [day11/README.md](day11/README.md) |
 | Day 12 | 2026-12-30 | 1721-1862 | [day12/README.md](day12/README.md) |
 | Day 13 | 2026-12-31 | 1863-1989 | [day13/README.md](day13/README.md) |
