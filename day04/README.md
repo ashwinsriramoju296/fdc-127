@@ -1,0 +1,24 @@
+# FDC Day 04
+
+Date in tracker: 2026-12-23
+Tracker row range: 452-788
+
+## Batches
+
+| Batch | Files | Piece range |
+|-------|-------|-------------|
+| Batch B | 7 | S001-S127 |
+
+## Files
+
+| File | Pieces held | Link |
+|------|-------------|------|
+| batch-B1a-S001-S011.md | S001-S011 | [batch-B1a-S001-S011.md](batch-B1a-S001-S011.md) |
+| batch-B1b-S012-S021.md | S012-S021 | [batch-B1b-S012-S021.md](batch-B1b-S012-S021.md) |
+| batch-B2-S022-S042.md | S022-S042 | [batch-B2-S022-S042.md](batch-B2-S022-S042.md) |
+| batch-B3-S043-S063.md | S043-S063 | [batch-B3-S043-S063.md](batch-B3-S043-S063.md) |
+| batch-B4-S064-S084.md | S064-S084 | [batch-B4-S064-S084.md](batch-B4-S064-S084.md) |
+| batch-B5-S085-S105.md | S085-S105 | [batch-B5-S085-S105.md](batch-B5-S085-S105.md) |
+| batch-B6-S106-S127.md | S106-S127 | [batch-B6-S106-S127.md](batch-B6-S106-S127.md) |
+
+See the top [README.md](../README.md) and [README-part2.md](../README-part2.md).
