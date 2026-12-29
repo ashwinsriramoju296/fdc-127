@@ -1,7 +1,7 @@
 # FDC Day 10
 
 Date in tracker: 2026-12-28
-Tracker row range: 1421-1711
+Tracker row range: 1421-1575
 
 ## Batches
 
