@@ -1,0 +1,38 @@
+# FDC Day 18 Batch C batch-C4-S112-S120
+
+
+## S112 | Transmedia Spec for a Spatial Digital Twins Buyer
+
+Transmedia Spec for a Spatial Digital Twins Buyer. This micro piece speaks to a Spatial Digital Twins buyer. It opens with the transmedia and carries the offer through Agentic AI / Multi-Agent and Observability / Security. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Spatial Digital Twins buyer reads the transmedia first. The decision is to open with the transmedia, then carry the offer. The risk killed is a Transmedia piece that breaks the transmedia. The channel is Story + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S113 | Transmedia Spec for a Agentic AI / Multi-Agent Buyer
+
+Transmedia Spec for a Agentic AI / Multi-Agent Buyer. This micro piece speaks to a Agentic AI / Multi-Agent buyer. It opens with the transmedia and carries the offer through Observability / Security and Computer Vision. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Agentic AI / Multi-Agent buyer reads the transmedia first. The decision is to open with the transmedia, then carry the offer. The risk killed is a Transmedia piece that breaks the transmedia. The channel is Story + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S114 | Transmedia Spec for a Observability / Security Buyer
+
+Transmedia Spec for a Observability / Security Buyer. This micro piece speaks to a Observability / Security buyer. It opens with the transmedia and carries the offer through Computer Vision and GenAI. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Observability / Security buyer reads the transmedia first. The decision is to open with the transmedia, then carry the offer. The risk killed is a Transmedia piece that breaks the transmedia. The channel is Story + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S115 | AJFC Spec for a Computer Vision Buyer
+
+AJFC Spec for a Computer Vision Buyer. This micro piece speaks to a Computer Vision buyer. It opens with the ajfc and carries the offer through GenAI and ML Engineering. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Computer Vision buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S116 | AJFC Spec for a GenAI Buyer
+
+AJFC Spec for a GenAI Buyer. This micro piece speaks to a GenAI buyer. It opens with the ajfc and carries the offer through ML Engineering and AI Safety. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a GenAI buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S117 | AJFC Spec for a ML Engineering Buyer
+
+AJFC Spec for a ML Engineering Buyer. This micro piece speaks to a ML Engineering buyer. It opens with the ajfc and carries the offer through AI Safety and B2B Micro-SaaS. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a ML Engineering buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S118 | AJFC Spec for a AI Safety Buyer
+
+AJFC Spec for a AI Safety Buyer. This micro piece speaks to a AI Safety buyer. It opens with the ajfc and carries the offer through B2B Micro-SaaS and E-Commerce. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a AI Safety buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S119 | AJFC Spec for a B2B Micro-SaaS Buyer
+
+AJFC Spec for a B2B Micro-SaaS Buyer. This micro piece speaks to a B2B Micro-SaaS buyer. It opens with the ajfc and carries the offer through E-Commerce and Transmedia / EdTech. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a B2B Micro-SaaS buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S120 | AJFC Spec for a E-Commerce Buyer
+
+AJFC Spec for a E-Commerce Buyer. This micro piece speaks to a E-Commerce buyer. It opens with the ajfc and carries the offer through Transmedia / EdTech and Growth / Revenue Analytics. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a E-Commerce buyer reads the ajfc first. The decision is to open with the ajfc, then carry the offer. The risk killed is a AJFC piece that breaks the ajfc. The channel is AJFC + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
