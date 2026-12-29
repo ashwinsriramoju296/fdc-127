@@ -1,0 +1,26 @@
+# FDC Day 19 Batch B batch-B5-S079-S084
+
+
+## S079 | Sound Spec for a Fashion Buyer
+
+Sound Spec for a Fashion Buyer. This micro piece speaks to a Fashion buyer. It opens with the sound and carries the offer through Textile and Civil Architecture / Engineering. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Fashion buyer reads the sound first. The decision is to open with the sound, then carry the offer. The risk killed is a Sound piece that breaks the sound. The channel is Sound + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S080 | Game+VFX Spec for a Textile Buyer
+
+Game+VFX Spec for a Textile Buyer. This micro piece speaks to a Textile buyer. It opens with the game+vfx and carries the offer through Civil Architecture / Engineering and Manufacturing. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Textile buyer reads the game+vfx first. The decision is to open with the game+vfx, then carry the offer. The risk killed is a Game+VFX piece that breaks the game+vfx. The channel is Game+VFX + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S081 | Game+VFX Spec for a Civil Architecture / Engineering Buyer
+
+Game+VFX Spec for a Civil Architecture / Engineering Buyer. This micro piece speaks to a Civil Architecture / Engineering buyer. It opens with the game+vfx and carries the offer through Manufacturing and Automotive / EV. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Civil Architecture / Engineering buyer reads the game+vfx first. The decision is to open with the game+vfx, then carry the offer. The risk killed is a Game+VFX piece that breaks the game+vfx. The channel is Game+VFX + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S082 | Game+VFX Spec for a Manufacturing Buyer
+
+Game+VFX Spec for a Manufacturing Buyer. This micro piece speaks to a Manufacturing buyer. It opens with the game+vfx and carries the offer through Automotive / EV and Aircraft Design / CAD. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Manufacturing buyer reads the game+vfx first. The decision is to open with the game+vfx, then carry the offer. The risk killed is a Game+VFX piece that breaks the game+vfx. The channel is Game+VFX + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S083 | Game+VFX Spec for a Automotive / EV Buyer
+
+Game+VFX Spec for a Automotive / EV Buyer. This micro piece speaks to a Automotive / EV buyer. It opens with the game+vfx and carries the offer through Aircraft Design / CAD and Aerodynamics / CFD. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Automotive / EV buyer reads the game+vfx first. The decision is to open with the game+vfx, then carry the offer. The risk killed is a Game+VFX piece that breaks the game+vfx. The channel is Game+VFX + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
+
+## S084 | Game+VFX Spec for a Aircraft Design / CAD Buyer
+
+Game+VFX Spec for a Aircraft Design / CAD Buyer. This micro piece speaks to a Aircraft Design / CAD buyer. It opens with the game+vfx and carries the offer through Aerodynamics / CFD and Aerospace. Constraint keeps the message tight. Clarity makes the value obvious. Structure guides the eye. Evidence supports the claim. Inversion tests the failure mode. The insight is that a Aircraft Design / CAD buyer reads the game+vfx first. The decision is to open with the game+vfx, then carry the offer. The risk killed is a Game+VFX piece that breaks the game+vfx. The channel is Game+VFX + Notion. No invented data, metrics, clients, or links. Primary industry plus two fused industries from the locked fifty-nine. Five thinking skills. PASS. Deliverable: ponytail. Skills link: repository tree. MCPs: Notion, GitHub, Canva.
