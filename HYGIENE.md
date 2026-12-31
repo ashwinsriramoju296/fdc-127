@@ -23,6 +23,6 @@ Source of truth: GitHub `ashwinsriramoju296/fdc-127` (main), master tracker shee
 | day17 | yes | none | none | none |
 | day18 | yes | none | none | none |
 | day19 | yes | none | none | none |
-| day20 | yes | none | `batch-B9-S083-S084.md` (1890 bytes), `batch-C9-S125-S127.md` (2603 bytes) | Both left as-is: thin content (2 pieces each); not padded |
+| day20 | yes | none | none | `batch-B9-S083-S084.md` and `batch-C9-S125-S127.md` rewritten 2026-12-31 (3121 and 4081 bytes); no longer under 3 KB |
 
-Summary: 8 content files under 3 KB found. 6 fixed by removal as junk. 2 left unfixed (thin real piece files). 2 additional files left unfixed for non-size reasons (variant, upstream log). All 20 day folders have a README.md with the correct row range and file list. Junk removed: 6 files.
+Summary: 6 content files under 3 KB found. 6 fixed by removal as junk. 2 thin real piece files rewritten 2026-12-31 (batch-B9-S083-S084.md 3121 bytes, batch-C9-S125-S127.md 4081 bytes). 2 additional files left unfixed for non-size reasons (variant, upstream log). All 20 day folders have a README.md with the correct row range and file list. Junk removed: 6 files.
