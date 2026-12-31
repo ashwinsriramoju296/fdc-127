@@ -7,7 +7,7 @@ Tracker row range: 306-451
 
 | Batch | Files | Piece range |
 |-------|-------|-------------|
-| Batch B | 7 | S001-S127 |
+| Batch B | 6 | S001-S127 |
 
 ## Files
 
