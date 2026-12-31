@@ -10,7 +10,6 @@ Tracker row range: 1721-1862
 | Batch A | 3 | S001-S042 |
 | Batch B | 5 | S043-S084 |
 | Batch C | 3 | S085-S127 |
-| Batch Other | 1 | - |
 
 ## Files
 
@@ -27,10 +26,5 @@ Tracker row range: 1721-1862
 | batch-C1-S085-S099.md | S085-S099 | [batch-C1-S085-S099.md](batch-C1-S085-S099.md) |
 | batch-C2-S100-S113.md | S100-S113 | [batch-C2-S100-S113.md](batch-C2-S100-S113.md) |
 | batch-C3-S114-S127.md | S114-S127 | [batch-C3-S114-S127.md](batch-C3-S114-S127.md) |
-| rows-B.json | - | [rows-B.json](rows-B.json) |
-
-## Leftover test or placeholder files (left alone)
-
-- rows-B.json (leftover)
 
 See the top [README.md](../README.md) and [README-part2.md](../README-part2.md).
