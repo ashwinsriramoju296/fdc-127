@@ -24,21 +24,21 @@ Rules used across every piece: the locked 59-industry list (one industry per sub
 
 | Day | Tracker date | Row range | Folder README |
 |-----|--------------|-----------|---------------|
-| Day 01 | 2026-12-20 | 2-188 | [day01/README.md](day01/README.md) |
-| Day 02 | 2026-12-21 | 164-738 | [day02/README.md](day02/README.md) |
-| Day 03 | 2026-12-22 | 309-753 | [day03/README.md](day03/README.md) |
-| Day 04 | 2026-12-23 | 453-791 | [day04/README.md](day04/README.md) |
-| Day 05 | 2026-12-24 | 582-785 | [day05/README.md](day05/README.md) |
-| Day 06 | 2026-12-25 | 792-948 | [day06/README.md](day06/README.md) |
-| Day 07 | 2026-12-25 | 949-1106 | [day07/README.md](day07/README.md) |
-| Day 08 | 2026-12-26 | 1107-1265 | [day08/README.md](day08/README.md) |
+| Day 01 | 2026-12-20 | 2-163 | [day01/README.md](day01/README.md) |
+| Day 02 | 2026-12-21 | 164-308 | [day02/README.md](day02/README.md) |
+| Day 03 | 2026-12-22 | 309-454 | [day03/README.md](day03/README.md) |
+| Day 04 | 2026-12-23 | 455-581 | [day04/README.md](day04/README.md) |
+| Day 05 | 2026-12-24 | 582-791 | [day05/README.md](day05/README.md) |
+| Day 06 | 2026-12-25 | 792-949 | [day06/README.md](day06/README.md) |
+| Day 07 | 2026-12-25 | 950-1107 | [day07/README.md](day07/README.md) |
+| Day 08 | 2026-12-26 | 1108-1265 | [day08/README.md](day08/README.md) |
 | Day 09 | 2026-12-27 | 1266-1423 | [day09/README.md](day09/README.md) |
-| Day 10 | 2026-12-28 | 1424-1714 | [day10/README.md](day10/README.md) |
-| Day 11 | 2026-12-29 | 1580-1780 | [day11/README.md](day11/README.md) |
-| Day 12 | 2026-12-30 | 1724-1865 | [day12/README.md](day12/README.md) |
+| Day 10 | 2026-12-28 | 1424-1574 | [day10/README.md](day10/README.md) |
+| Day 11 | 2026-12-29 | 1575-1780 | [day11/README.md](day11/README.md) |
+| Day 12 | 2026-12-30 | 1781-1865 | [day12/README.md](day12/README.md) |
 | Day 13 | 2026-12-31 | 1866-1992 | [day13/README.md](day13/README.md) |
-| Day 14 | 2027-01-01 | 1993-2118 | [day14/README.md](day14/README.md) |
-| Day 15 | 2027-01-02 | 2119-2246 | [day15/README.md](day15/README.md) |
+| Day 14 | 2027-01-01 | 1993-2119 | [day14/README.md](day14/README.md) |
+| Day 15 | 2027-01-02 | 2120-2246 | [day15/README.md](day15/README.md) |
 | Day 16 | 2027-01-03 | 2247-2373 | [day16/README.md](day16/README.md) |
 | Day 17 | 2027-01-04 | 2374-2500 | [day17/README.md](day17/README.md) |
 | Day 18 | 2027-01-05 | 2501-2627 | [day18/README.md](day18/README.md) |
