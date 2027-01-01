@@ -1,7 +1,7 @@
 # FDC Day 17
 
 Date in tracker: 2027-01-04
-Tracker row range: 2371-2497
+Tracker row range: 2374-2500
 
 ## Batches
 
