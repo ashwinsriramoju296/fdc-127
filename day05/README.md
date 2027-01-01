@@ -1,7 +1,7 @@
 # FDC Day 05
 
 Date in tracker: 2026-12-24
-Tracker row range: 582-785
+Tracker row range: 582-791
 
 ## Batches
 
