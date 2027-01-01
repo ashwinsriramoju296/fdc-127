@@ -1,7 +1,7 @@
 # FDC Day 01
 
 Date in tracker: 2026-12-20
-Tracker row range: 2-160
+Tracker row range: 2-188
 
 ## Batches
 
