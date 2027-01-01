@@ -1,7 +1,7 @@
 # FDC Day 13
 
 Date in tracker: 2026-12-31
-Tracker row range: 1863-1989
+Tracker row range: 1866-1992
 
 ## Batches
 
